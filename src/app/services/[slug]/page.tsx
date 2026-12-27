@@ -77,7 +77,7 @@ export default async function ServiceDetailPage({
       />
 
       <PageHero
-        eyebrow={`Discipline ${service.number}`}
+        eyebrow="Specialized Service"
         title={service.title}
         subtitle={service.shortDescription}
         image={service.heroImage}

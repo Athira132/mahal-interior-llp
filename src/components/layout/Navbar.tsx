@@ -176,9 +176,6 @@ export function Navbar() {
                       }`}
                     >
                       <span>{link.label}</span>
-                      <span className="font-sans text-[11px] uppercase tracking-[0.2em] text-onyx/40">
-                        0{index + 1}
-                      </span>
                     </Link>
                   </motion.div>
                 );

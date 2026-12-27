@@ -20,7 +20,7 @@ export function IntroSection() {
           <div className="lg:col-span-5 lg:pt-8">
             <FadeIn>
               <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
-                01 — The Practice
+                The Practice
               </p>
             </FadeIn>
 
@@ -78,8 +78,8 @@ export function IntroSection() {
             >
               <div className="relative aspect-[9/16] w-28 shrink-0 overflow-hidden bg-limestone sm:w-36 lg:w-full">
                 <Image
-                  src="/images/posters/luxury-bedroom.webp"
-                  alt="Executed bedroom interior by MAHAL INTERIOR LLP"
+                  src="/images/posters/project-walkthrough-1.webp"
+                  alt="Executed upholstered bedroom suite by MAHAL INTERIOR LLP"
                   fill
                   sizes="(max-width: 1024px) 144px, 240px"
                   className="object-cover"

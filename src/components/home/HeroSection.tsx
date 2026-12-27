@@ -14,7 +14,7 @@ export function HeroSection() {
   const prefersReducedMotion = useReducedMotion();
 
   return (
-    <section className="relative flex min-h-[92vh] items-end overflow-hidden bg-onyx pt-24 pb-14 text-porcelain sm:min-h-screen sm:pb-16 lg:items-center lg:pt-24 lg:pb-16">
+    <section className="relative flex min-h-[88vh] items-start overflow-hidden bg-onyx pt-28 pb-16 text-porcelain sm:min-h-[92vh] sm:pt-32 lg:min-h-screen lg:items-center lg:pt-24 lg:pb-16">
       {/* Mobile Background: Full-Bleed Edge-to-Edge Video */}
       <div className="absolute inset-0 lg:hidden">
         <ViewportVideo

@@ -47,7 +47,7 @@ export function ProcessSection() {
         <div className="max-w-2xl">
           <FadeIn>
             <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
-              06 — Methodology
+              Methodology
             </p>
           </FadeIn>
           <MaskedHeading
@@ -86,10 +86,7 @@ export function ProcessSection() {
                 <div className="absolute -left-[29px] top-2 h-2.5 w-2.5 border border-espresso bg-porcelain sm:hidden" />
                 <div className="mb-4 hidden h-2.5 w-2.5 border border-espresso bg-porcelain lg:absolute lg:left-0 lg:top-2.5 lg:block" />
 
-                <span className="text-xs font-semibold tracking-[0.24em] text-onyx">
-                  {stage.step}
-                </span>
-                <h3 className="mt-2 font-serif text-2xl text-onyx">
+                <h3 className="font-serif text-2xl text-onyx">
                   {stage.title}
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-espresso">

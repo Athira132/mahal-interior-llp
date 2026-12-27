@@ -34,7 +34,7 @@ export function SectorsSection() {
           <div className="lg:col-span-5">
             <FadeIn>
               <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
-                05 — Residential & Commercial
+                Residential & Commercial
               </p>
             </FadeIn>
             <MaskedHeading

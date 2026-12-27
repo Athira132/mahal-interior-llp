@@ -11,7 +11,7 @@ export function StrengthSection() {
         <FadeIn className="mb-14 flex flex-col justify-between gap-4 border-b border-onyx/15 pb-6 sm:flex-row sm:items-end">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
-              02 — Our Strength
+              Our Strength
             </p>
             <h2 className="mt-2 font-serif text-3xl tracking-tight text-onyx sm:text-4xl">
               Discipline at Architectural Scale

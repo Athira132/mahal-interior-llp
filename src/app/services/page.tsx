@@ -70,10 +70,7 @@ export default function ServicesPage() {
                   }`}
                 >
                   <FadeIn>
-                    <span className="text-xs font-semibold tracking-[0.26em] text-onyx">
-                      {service.number}
-                    </span>
-                    <h2 className="mt-2 font-serif text-4xl tracking-[-0.02em] text-onyx sm:text-5xl">
+                    <h2 className="font-serif text-4xl tracking-[-0.02em] text-onyx sm:text-5xl">
                       {service.title}
                     </h2>
                     <div className="my-6 h-px w-14 bg-onyx" />

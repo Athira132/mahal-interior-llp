@@ -16,7 +16,7 @@ export function VisionSection() {
         <div className="lg:col-span-6">
           <FadeIn>
             <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
-              07 — {SITE_CONFIG.vision.heading}
+              {SITE_CONFIG.vision.heading}
             </p>
           </FadeIn>
           <MaskedHeading

@@ -151,13 +151,10 @@ export default function AboutPage() {
           <div className="mt-14 grid grid-cols-1 gap-10 border-t border-onyx/15 pt-12 md:grid-cols-2 lg:gap-14">
             {PILLARS.map((pillar, idx) => (
               <FadeIn key={pillar.number} delay={idx * 0.08}>
-                <span className="text-xs font-medium tracking-[0.24em] text-bronze">
-                  {pillar.number}
-                </span>
-                <h3 className="mt-2 font-serif text-3xl text-onyx">
+                <h3 className="font-serif text-3xl text-onyx">
                   {pillar.title}
                 </h3>
-                <p className="mt-3 max-w-lg text-base leading-relaxed text-espresso/80">
+                <p className="mt-3 max-w-lg text-base leading-relaxed text-espresso">
                   {pillar.description}
                 </p>
               </FadeIn>

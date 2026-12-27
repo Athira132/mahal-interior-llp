@@ -304,11 +304,11 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
   },
   {
     id: "gal-bedroom-1",
-    title: "Upholstered Suite & Fluted Headboard",
+    title: "Upholstered Bedroom & Wave Mirror Suite",
     category: "Bedrooms",
-    src: "/images/posters/luxury-bedroom.webp",
-    alt: "Luxury bedroom interior with upholstered bed, fluted headboard wall panel, and warm cove lighting",
-    projectSlug: "contemporary-bedroom-interiors",
+    src: "/images/posters/project-walkthrough-1.webp",
+    alt: "Upholstered bedroom suite with framed wall panelling and wave mirror by MAHAL INTERIOR LLP",
+    projectSlug: "upholstered-bedroom-and-mirror-suite",
     aspect: "tall",
   },
   {
@@ -367,4 +367,67 @@ export const GALLERY_CATEGORIES: ("All" | ProjectCategory)[] = [
   "Dining & Staircases",
   "Handrails",
   "Ceiling & Lighting",
+];
+
+export const HOMEPAGE_FEATURED_VIDEO_IDS = [
+  "modular-kitchen",
+  "upholstered-bedroom-suite",
+  "dining-staircase",
+  "modern-residence-architecture",
+] as const;
+
+export const HOMEPAGE_FEATURED_VIDEOS: ProjectVideoItem[] =
+  HOMEPAGE_FEATURED_VIDEO_IDS.map(
+    (id) => PROJECT_VIDEOS.find((v) => v.id === id)!
+  );
+
+export interface ShowcaseCategoryItem {
+  id: string;
+  label: string;
+  serviceSlug: string;
+  description: string;
+  project: ProjectVideoItem;
+}
+
+export const INTERACTIVE_SHOWCASE_CATEGORIES: ShowcaseCategoryItem[] = [
+  {
+    id: "modular-kitchen",
+    label: "Modular Kitchen",
+    serviceSlug: "modular-kitchen",
+    description:
+      "Handleless matte cabinetry, tall appliance towers, and warm under-cabinet LED task lighting.",
+    project: PROJECT_VIDEOS.find((v) => v.id === "spacious-l-modular-kitchen")!,
+  },
+  {
+    id: "bedroom-interiors",
+    label: "Bedroom Interiors",
+    serviceSlug: "bedroom-interiors",
+    description:
+      "Tailored upholstered headboards, custom wardrobes, wave dressing mirrors, and cove lighting.",
+    project: PROJECT_VIDEOS.find((v) => v.id === "upholstered-bedroom-suite")!,
+  },
+  {
+    id: "dining-interiors",
+    label: "Dining Interiors",
+    serviceSlug: "interior-design",
+    description:
+      "Marble-finish dining tables, coffered ceilings, sculpted seating, and coordinated wash niches.",
+    project: PROJECT_VIDEOS.find((v) => v.id === "classic-dining-coffered-ceiling")!,
+  },
+  {
+    id: "living-spaces",
+    label: "Living Spaces",
+    serviceSlug: "interior-design",
+    description:
+      "Monochrome architectural elevations, timber joinery, and cohesive residential living environments.",
+    project: PROJECT_VIDEOS.find((v) => v.id === "modern-residence-architecture")!,
+  },
+  {
+    id: "architectural-details",
+    label: "Architectural Details",
+    serviceSlug: "handrails",
+    description:
+      "Floating timber staircases, matte-black balusters, custom ceiling drops, and full-height drapery.",
+    project: PROJECT_VIDEOS.find((v) => v.id === "floating-timber-staircase")!,
+  },
 ];
