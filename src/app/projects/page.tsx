@@ -43,8 +43,9 @@ export default function ProjectsPage() {
         eyebrow="Digital Showroom"
         title="Spaces That Speak for Themselves."
         subtitle="Walk through our completed residential interiors—featuring bespoke wardrobes, marble-finish dining spaces, staircase handrails, and handleless modular kitchens."
-        image="/images/posters/luxury-bedroom.webp"
-        imageAlt="Luxury bedroom project by MAHAL INTERIOR LLP"
+        image="/images/concept/living-room.jpg"
+        imageAlt="Bright contemporary luxury interior with white walls, large daylight windows, and sculptural furniture"
+        isIllustrative
       />
 
       <ProjectsShowroomClient />

@@ -70,7 +70,7 @@ export function VideoShowcaseSection() {
                     </div>
 
                     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                      <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-bronze">
+                      <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-porcelain/70">
                         {project.category}
                       </p>
                       <h3 className="mt-1.5 font-serif text-2xl leading-snug text-porcelain transition-transform duration-300 group-hover:translate-x-1">

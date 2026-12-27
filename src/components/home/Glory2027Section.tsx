@@ -8,10 +8,10 @@ import { FadeIn, MaskedHeading } from "@/components/motion/ArchitecturalReveal";
 
 export function Glory2027Section() {
   return (
-    <section className="relative overflow-hidden bg-espresso py-24 text-porcelain sm:py-32 lg:py-36">
+    <section className="relative overflow-hidden bg-onyx py-24 text-porcelain sm:py-32 lg:py-36">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(146,123,96,0.22),transparent_55%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(255,255,255,0.08),transparent_55%)]"
       />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
@@ -33,7 +33,7 @@ export function Glory2027Section() {
             <MaskedHeading
               as="p"
               delay={0.12}
-              className="mt-4 font-serif text-3xl italic tracking-tight text-bronze sm:text-4xl lg:text-5xl"
+              className="mt-4 font-serif text-3xl italic tracking-tight text-porcelain/80 sm:text-4xl lg:text-5xl"
             >
               {SITE_CONFIG.glory2027.headline}
             </MaskedHeading>

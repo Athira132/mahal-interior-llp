@@ -118,7 +118,7 @@ export function HeroSection() {
                 <Play className="ml-0.5 h-3.5 w-3.5" />
               </div>
               <div className="absolute inset-x-0 bottom-0 p-4">
-                <p className="text-[9px] font-medium uppercase tracking-[0.24em] text-bronze">
+                <p className="text-[9px] font-medium uppercase tracking-[0.24em] text-porcelain/75">
                   Executed Project
                 </p>
                 <p className="mt-1 font-serif text-base text-porcelain">

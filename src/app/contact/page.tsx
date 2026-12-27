@@ -91,7 +91,7 @@ export default function ContactPage() {
                 href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 bg-espresso px-6 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-porcelain transition hover:bg-onyx"
+                className="inline-flex items-center gap-2.5 bg-onyx px-6 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-porcelain transition hover:bg-espresso"
               >
                 <MessageCircle className="h-4 w-4 text-limestone" />
                 WhatsApp Enquiry

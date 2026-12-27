@@ -49,21 +49,21 @@ export function Navbar() {
             : "border-b border-onyx/10 bg-porcelain/95 text-onyx backdrop-blur-md"
         }`}
       >
-        <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-14">
+        <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-5 sm:h-22 sm:px-8 lg:px-14">
           {/* Official Brand Logo */}
           <Link
             href="/"
             onClick={() => setMobileOpen(false)}
             aria-label={`${SITE_CONFIG.name} Home`}
-            className="relative z-50 flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze"
+            className="relative z-50 flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze"
           >
-            <div className="relative h-12 w-28 sm:h-14 sm:w-32">
+            <div className="relative h-12 w-36 sm:h-14 sm:w-44 lg:h-15 lg:w-48">
               <Image
                 src={SITE_CONFIG.logo}
                 alt={SITE_CONFIG.name}
                 fill
                 priority
-                sizes="(max-width: 640px) 112px, 128px"
+                sizes="(max-width: 640px) 144px, (max-width: 1024px) 176px, 192px"
                 className={`object-contain object-left transition-all duration-300 ${
                   overDarkHero ? "brightness-0 invert" : ""
                 }`}
