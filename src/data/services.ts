@@ -24,11 +24,13 @@ export const SERVICES: ServiceItem[] = [
       "Premium residential and commercial interior design solutions tailored to individual spaces.",
     fullDescription:
       "From private residences and luxury apartments to resorts, hotels, hospitals, and shopping malls across Kerala, MAHAL INTERIOR LLP delivers cohesive turnkey interior architecture. Every space is planned around natural light, circulation, material longevity, and refined proportion.",
-    heroImage: "/images/posters/dining-interior.webp",
-    secondaryImage: "/images/projects/dining-interior-2.webp",
+    heroImage: "/images/concept/living-room.jpg",
+    heroImageIsIllustrative: true,
+    secondaryImage: "/images/concept/dining-room.jpg",
+    secondaryImageIsIllustrative: true,
     benefits: [
       "End-to-end residential and commercial spatial planning",
-      "Cohesive material palettes in wood, stone, metal, and soft furnishings",
+      "Cohesive material palettes in timber, limestone, stone, and soft furnishings",
       "Execution by 100+ skilled in-house craftsmen and site supervisors",
       "Backed by our dedicated post-handover maintenance team",
     ],
@@ -50,9 +52,11 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Contemporary modular kitchens combining functionality, elegance and efficient storage solutions.",
     fullDescription:
-      "Engineered for everyday ergonomics and timeless visual calm, our modular kitchens pair handleless matte finishes, walnut accents, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
-    heroImage: "/images/posters/modular-kitchen.webp",
-    secondaryImage: "/images/projects/modular-kitchen-2.webp",
+      "Engineered for everyday ergonomics and architectural calm, our modular kitchens pair handleless matte and smoked timber finishes, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
+    heroImage: "/images/concept/modular-kitchen.jpg",
+    heroImageIsIllustrative: true,
+    secondaryImage: "/images/posters/modular-kitchen.webp",
+    secondaryImageIsIllustrative: false,
     benefits: [
       "Ergonomic L-shaped, U-shaped, parallel, and island kitchen layouts",
       "Moisture-resistant carcasses and precision edge-banded shutters",
@@ -77,11 +81,13 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Customized bedroom furniture, wardrobes and sophisticated interior finishes.",
     fullDescription:
-      "Designed as tranquil private sanctuaries, our bedroom interiors integrate custom upholstered beds, fluted headboard wall panelling, mirrored or matte full-height wardrobes, bedside joinery, and layered ambient lighting.",
-    heroImage: "/images/posters/luxury-bedroom.webp",
-    secondaryImage: "/images/projects/luxury-bedroom-2.webp",
+      "Designed as tranquil private sanctuaries, our bedroom interiors integrate custom upholstered beds, fluted headboard wall panelling, mirrored or bronze-glass full-height wardrobes, bedside joinery, and layered ambient lighting.",
+    heroImage: "/images/concept/bedroom.jpg",
+    heroImageIsIllustrative: true,
+    secondaryImage: "/images/concept/wardrobes.jpg",
+    secondaryImageIsIllustrative: true,
     benefits: [
-      "Floor-to-ceiling wardrobes with mirrored, glass, or matte finishes",
+      "Floor-to-ceiling wardrobes with mirrored, smoked glass, or matte finishes",
       "Bespoke headboards, fluted panelling, and acoustic softness",
       "Optimized internal wardrobe organizers for effortless daily living",
       "Warm indirect lighting for restful evening ambiance",
@@ -107,7 +113,8 @@ export const SERVICES: ServiceItem[] = [
       "Eliminate guesswork before site work begins. Our 3D visualization studio translates floor plans into photorealistic views, allowing you to review proportions, lighting moods, ceiling profiles, and material combinations with complete clarity.",
     heroImage: "/images/editorial/design-studio-materials.jpg",
     heroImageIsIllustrative: true,
-    secondaryImage: "/images/posters/dining-interior.webp",
+    secondaryImage: "/images/concept/commercial.jpg",
+    secondaryImageIsIllustrative: true,
     benefits: [
       "True-to-scale spatial previews before fabrication starts",
       "Accurate comparison of veneers, laminates, stones, and paint tones",
@@ -132,8 +139,10 @@ export const SERVICES: ServiceItem[] = [
       "Elegant curtains and window treatments that enhance the character of interior spaces.",
     fullDescription:
       "Window treatments soften architectural lines and shape natural daylight. We tailor full-height sheer and blackout drapery, concealed ceiling tracks, and motorized or manual blinds that harmonize with your room palette.",
-    heroImage: "/images/projects/luxury-bedroom-2.webp",
-    secondaryImage: "/images/posters/luxury-bedroom.webp",
+    heroImage: "/images/concept/curtains.jpg",
+    heroImageIsIllustrative: true,
+    secondaryImage: "/images/projects/luxury-bedroom-2.webp",
+    secondaryImageIsIllustrative: false,
     benefits: [
       "Full-height ripple-fold and pleated drapery tailored to window proportions",
       "Layered sheer and blackout fabrics for privacy and daylight control",
@@ -158,9 +167,11 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Stylish and functional staircase handrails that complement architectural design.",
     fullDescription:
-      "A staircase is often the sculptural centerpiece of a home or commercial lobby. We craft durable, architecturally aligned handrails combining seasoned walnut-toned timber, matte-black steel balusters, and clean-line glass or metal detailing.",
-    heroImage: "/images/projects/dining-interior-1.webp",
-    secondaryImage: "/images/posters/dining-interior.webp",
+      "A staircase is often the sculptural centerpiece of a home or commercial lobby. We craft durable, architecturally aligned handrails combining seasoned espresso-toned timber, matte onyx steel balusters, and clean-line detailing.",
+    heroImage: "/images/concept/handrails.jpg",
+    heroImageIsIllustrative: true,
+    secondaryImage: "/images/projects/dining-interior-1.webp",
+    secondaryImageIsIllustrative: false,
     benefits: [
       "Precision-aligned timber top rails with powder-coated metal spindles",
       "Custom profiles matched to staircase treads and gallery landings",
@@ -185,9 +196,11 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Modern ceiling solutions incorporating elegant finishes and architectural lighting.",
     fullDescription:
-      "Architectural ceilings define volume, conceal services, and cast warm ambient glow across walls and cabinetry. We design and execute minimalist gypsum, cove, and wood-accented ceilings with recessed spotlights and indirect LED strips.",
-    heroImage: "/images/projects/modular-kitchen-2.webp",
-    secondaryImage: "/images/posters/modular-kitchen.webp",
+      "Architectural ceilings define volume, conceal services, and cast warm ambient glow across walls and cabinetry. We design and execute minimalist gypsum, coffered, and timber-accented ceilings with recessed spotlights and indirect LED strips.",
+    heroImage: "/images/concept/ceiling.jpg",
+    heroImageIsIllustrative: true,
+    secondaryImage: "/images/projects/modular-kitchen-2.webp",
+    secondaryImageIsIllustrative: false,
     benefits: [
       "Clean minimalist profiles with concealed LED cove illumination",
       "Recessed architectural downlights and spotlight zoning",

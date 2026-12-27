@@ -24,19 +24,20 @@ export default function ServicesPage() {
         eyebrow="Our Services"
         title="Crafted for Every Space."
         subtitle="Seven specialized architectural and interior disciplines executed under one roof—from 3D visualization to bespoke cabinetry, drapery, handrails, and ceilings."
-        image="/images/posters/modular-kitchen.webp"
-        imageAlt="Contemporary modular kitchen crafted by MAHAL INTERIOR LLP"
+        image="/images/concept/modular-kitchen.jpg"
+        imageAlt="Bespoke modular kitchen architectural concept"
+        isIllustrative
       />
 
-      <section className="bg-soft-white py-20 sm:py-28">
-        <div className="mx-auto max-w-[1440px] space-y-24 px-5 sm:px-8 lg:space-y-32 lg:px-12">
+      <section className="bg-porcelain py-20 sm:py-28">
+        <div className="mx-auto max-w-[1440px] space-y-24 px-5 sm:px-8 lg:space-y-32 lg:px-14">
           {SERVICES.map((service, index) => {
             const isReversed = index % 2 === 1;
 
             return (
               <article
                 key={service.slug}
-                className="grid grid-cols-1 items-center gap-10 border-b border-charcoal/10 pb-20 last:border-b-0 last:pb-0 lg:grid-cols-12 lg:gap-16 lg:pb-24"
+                className="grid grid-cols-1 items-center gap-10 border-b border-onyx/10 pb-20 last:border-b-0 last:pb-0 lg:grid-cols-12 lg:gap-16 lg:pb-24"
               >
                 <div
                   className={`lg:col-span-6 ${
@@ -46,7 +47,7 @@ export default function ServicesPage() {
                   <CurtainReveal>
                     <Link
                       href={`/services/${service.slug}`}
-                      className="group relative block aspect-[4/3] w-full overflow-hidden bg-ivory"
+                      className="group relative block aspect-[4/3] w-full overflow-hidden border border-onyx/10 bg-limestone"
                     >
                       <Image
                         src={service.heroImage}
@@ -56,8 +57,8 @@ export default function ServicesPage() {
                         className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                       />
                       {service.heroImageIsIllustrative && (
-                        <span className="absolute bottom-3 left-3 bg-charcoal/80 px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-ivory backdrop-blur-sm">
-                          Illustrative Studio Concept
+                        <span className="absolute bottom-3 left-3 bg-onyx/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-porcelain">
+                          Illustrative Architectural Concept
                         </span>
                       )}
                     </Link>
@@ -70,14 +71,14 @@ export default function ServicesPage() {
                   }`}
                 >
                   <FadeIn>
-                    <span className="text-xs font-medium tracking-[0.26em] text-champagne">
+                    <span className="text-xs font-medium tracking-[0.26em] text-bronze">
                       {service.number}
                     </span>
-                    <h2 className="mt-2 font-serif text-4xl font-light text-charcoal sm:text-5xl">
+                    <h2 className="mt-2 font-serif text-4xl tracking-[-0.02em] text-onyx sm:text-5xl">
                       {service.title}
                     </h2>
-                    <div className="my-6 h-px w-14 bg-champagne" />
-                    <p className="text-base leading-relaxed text-charcoal/80 sm:text-lg">
+                    <div className="my-6 h-px w-14 bg-bronze" />
+                    <p className="text-base leading-relaxed text-espresso/85 sm:text-lg">
                       {service.fullDescription}
                     </p>
 
@@ -85,9 +86,9 @@ export default function ServicesPage() {
                       {service.deliverables.map((item) => (
                         <li
                           key={item}
-                          className="flex items-start gap-2.5 text-sm text-charcoal/75"
+                          className="flex items-start gap-2.5 text-sm text-espresso/80"
                         >
-                          <span className="mt-2 h-1 w-1 shrink-0 bg-walnut" />
+                          <span className="mt-2 h-1 w-1 shrink-0 bg-bronze" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -96,14 +97,14 @@ export default function ServicesPage() {
                     <div className="mt-8 flex flex-wrap items-center gap-4">
                       <Link
                         href={`/services/${service.slug}`}
-                        className="group inline-flex items-center gap-3 bg-charcoal px-7 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-ivory transition hover:bg-walnut"
+                        className="group inline-flex items-center gap-3 bg-onyx px-7 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-porcelain transition hover:bg-espresso"
                       >
                         Explore {service.title}
                         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </Link>
                       <Link
                         href="/contact#consultation"
-                        className="inline-flex items-center border border-charcoal/30 px-6 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-charcoal transition hover:border-walnut hover:text-walnut"
+                        className="inline-flex items-center border border-onyx/30 px-6 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-onyx transition hover:border-onyx hover:bg-limestone"
                       >
                         Enquire
                       </Link>

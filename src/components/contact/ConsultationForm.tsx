@@ -38,7 +38,7 @@ export function ConsultationForm() {
         <div>
           <label
             htmlFor="fullName"
-            className="block text-xs font-medium uppercase tracking-[0.2em] text-charcoal/80"
+            className="block text-xs font-medium uppercase tracking-[0.2em] text-onyx/80"
           >
             Full Name *
           </label>
@@ -50,14 +50,14 @@ export function ConsultationForm() {
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
             placeholder="Your full name"
-            className="mt-2 w-full border border-charcoal/25 bg-ivory px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 focus:border-walnut focus:outline-none"
+            className="mt-2 w-full border border-onyx/25 bg-porcelain px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:border-espresso focus:outline-none"
           />
         </div>
 
         <div>
           <label
             htmlFor="phone"
-            className="block text-xs font-medium uppercase tracking-[0.2em] text-charcoal/80"
+            className="block text-xs font-medium uppercase tracking-[0.2em] text-onyx/80"
           >
             Phone Number *
           </label>
@@ -69,7 +69,7 @@ export function ConsultationForm() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98XXX XXXXX"
-            className="mt-2 w-full border border-charcoal/25 bg-ivory px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 focus:border-walnut focus:outline-none"
+            className="mt-2 w-full border border-onyx/25 bg-porcelain px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:border-espresso focus:outline-none"
           />
         </div>
       </div>
@@ -78,7 +78,7 @@ export function ConsultationForm() {
         <div>
           <label
             htmlFor="location"
-            className="block text-xs font-medium uppercase tracking-[0.2em] text-charcoal/80"
+            className="block text-xs font-medium uppercase tracking-[0.2em] text-onyx/80"
           >
             Location *
           </label>
@@ -90,14 +90,14 @@ export function ConsultationForm() {
             value={location}
             onChange={(e) => setLocation(e.target.value)}
             placeholder="e.g. Nadapuram, Kozhikode"
-            className="mt-2 w-full border border-charcoal/25 bg-ivory px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 focus:border-walnut focus:outline-none"
+            className="mt-2 w-full border border-onyx/25 bg-porcelain px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:border-espresso focus:outline-none"
           />
         </div>
 
         <div>
           <label
             htmlFor="service"
-            className="block text-xs font-medium uppercase tracking-[0.2em] text-charcoal/80"
+            className="block text-xs font-medium uppercase tracking-[0.2em] text-onyx/80"
           >
             Required Service *
           </label>
@@ -106,7 +106,7 @@ export function ConsultationForm() {
             name="service"
             value={service}
             onChange={(e) => setService(e.target.value)}
-            className="mt-2 w-full border border-charcoal/25 bg-ivory px-4 py-3 text-sm text-charcoal focus:border-walnut focus:outline-none"
+            className="mt-2 w-full border border-onyx/25 bg-porcelain px-4 py-3 text-sm text-onyx focus:border-espresso focus:outline-none"
           >
             {SERVICES.map((item) => (
               <option key={item.slug} value={item.title}>
@@ -123,7 +123,7 @@ export function ConsultationForm() {
       <div>
         <label
           htmlFor="message"
-          className="block text-xs font-medium uppercase tracking-[0.2em] text-charcoal/80"
+          className="block text-xs font-medium uppercase tracking-[0.2em] text-onyx/80"
         >
           Message
         </label>
@@ -134,22 +134,22 @@ export function ConsultationForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Tell us about your space, timeline, or design preferences..."
-          className="mt-2 w-full border border-charcoal/25 bg-ivory px-4 py-3 text-sm text-charcoal placeholder:text-charcoal/40 focus:border-walnut focus:outline-none"
+          className="mt-2 w-full border border-onyx/25 bg-porcelain px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:border-espresso focus:outline-none"
         />
       </div>
 
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-3 bg-charcoal px-8 py-4 text-xs font-medium uppercase tracking-[0.22em] text-ivory transition hover:bg-walnut sm:w-auto"
+        className="inline-flex w-full items-center justify-center gap-3 bg-onyx px-8 py-4 text-xs font-medium uppercase tracking-[0.22em] text-porcelain transition hover:bg-espresso sm:w-auto"
       >
-        <MessageCircle className="h-4 w-4 text-champagne" />
+        <MessageCircle className="h-4 w-4 text-limestone" />
         Continue to WhatsApp Enquiry
       </button>
 
       {preparedUrl && (
         <div
           role="status"
-          className="border border-walnut/30 bg-ivory p-4 text-sm text-charcoal/85"
+          className="border border-bronze/40 bg-limestone p-4 text-sm text-espresso"
         >
           <p>
             Your enquiry has been formatted for WhatsApp. Please press{" "}
@@ -159,7 +159,7 @@ export function ConsultationForm() {
             href={preparedUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-[0.18em] text-walnut underline underline-offset-4"
+            className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-[0.18em] text-onyx underline underline-offset-4"
           >
             Open WhatsApp Enquiry Again
             <ArrowUpRight className="h-3.5 w-3.5" />

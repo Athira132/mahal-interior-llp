@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
-import { motion, useInView, useReducedMotion } from "framer-motion";
+import { motion, useInView, useReducedMotion, useScroll, useTransform } from "framer-motion";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -22,10 +22,10 @@ export function CurtainReveal({
 
   return (
     <motion.div
-      initial={{ clipPath: "inset(12% 0% 0% 0%)", opacity: 0.4, scale: 1.03 }}
+      initial={{ clipPath: "inset(14% 0% 0% 0%)", opacity: 0.35, scale: 1.03 }}
       whileInView={{ clipPath: "inset(0% 0% 0% 0%)", opacity: 1, scale: 1 }}
-      viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.9, delay, ease: EASE }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.95, delay, ease: EASE }}
       className={className}
     >
       {children}
@@ -58,7 +58,7 @@ export function MaskedHeading({
         initial={{ y: "100%", opacity: 0 }}
         whileInView={{ y: "0%", opacity: 1 }}
         viewport={{ once: true, margin: "-40px" }}
-        transition={{ duration: 0.75, delay, ease: EASE }}
+        transition={{ duration: 0.8, delay, ease: EASE }}
         className={className}
       >
         {children}
@@ -71,7 +71,7 @@ export function FadeIn({
   children,
   className = "",
   delay = 0,
-  y = 20,
+  y = 18,
 }: {
   children: React.ReactNode;
   className?: string;
@@ -89,11 +89,41 @@ export function FadeIn({
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 0.7, delay, ease: EASE }}
+      transition={{ duration: 0.75, delay, ease: EASE }}
       className={className}
     >
       {children}
     </motion.div>
+  );
+}
+
+export function ParallaxFrame({
+  children,
+  className = "",
+  offset = 36,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  offset?: number;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const prefersReducedMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start end", "end start"],
+  });
+  const y = useTransform(scrollYProgress, [0, 1], [-offset, offset]);
+
+  if (prefersReducedMotion) {
+    return <div className={className}>{children}</div>;
+  }
+
+  return (
+    <div ref={ref} className={`overflow-hidden ${className}`}>
+      <motion.div style={{ y }} className="h-full w-full will-change-transform">
+        {children}
+      </motion.div>
+    </div>
   );
 }
 

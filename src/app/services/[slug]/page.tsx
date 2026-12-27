@@ -77,7 +77,7 @@ export default async function ServiceDetailPage({
       />
 
       <PageHero
-        eyebrow={`Service ${service.number}`}
+        eyebrow={`Discipline ${service.number}`}
         title={service.title}
         subtitle={service.shortDescription}
         image={service.heroImage}
@@ -85,36 +85,36 @@ export default async function ServiceDetailPage({
         isIllustrative={service.heroImageIsIllustrative}
       />
 
-      <section className="bg-soft-white py-20 sm:py-28">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-start lg:gap-16 lg:px-12">
+      <section className="bg-porcelain py-20 sm:py-28">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-start lg:gap-16 lg:px-14">
           <div className="lg:col-span-7">
             <Link
               href="/services"
-              className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-walnut transition hover:text-charcoal"
+              className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-bronze transition hover:text-onyx"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               All Services
             </Link>
 
-            <h2 className="mt-6 font-serif text-3xl font-light text-charcoal sm:text-4xl">
+            <h2 className="mt-6 font-serif text-3xl tracking-[-0.02em] text-onyx sm:text-4xl">
               Architectural Overview
             </h2>
-            <div className="my-6 h-px w-14 bg-champagne" />
-            <p className="text-base leading-relaxed text-charcoal/80 sm:text-lg">
+            <div className="my-6 h-px w-14 bg-bronze" />
+            <p className="text-base leading-relaxed text-espresso/85 sm:text-lg">
               {service.fullDescription}
             </p>
 
             <div className="mt-12">
-              <h3 className="text-xs font-medium uppercase tracking-[0.24em] text-walnut">
+              <h3 className="text-xs font-medium uppercase tracking-[0.24em] text-bronze">
                 Key Benefits
               </h3>
-              <ul className="mt-5 divide-y divide-charcoal/10 border-y border-charcoal/10">
+              <ul className="mt-5 divide-y divide-onyx/10 border-y border-onyx/10">
                 {service.benefits.map((benefit) => (
                   <li
                     key={benefit}
-                    className="flex items-start gap-4 py-4 text-base text-charcoal/85"
+                    className="flex items-start gap-4 py-4 text-base text-espresso/85"
                   >
-                    <Check className="mt-1 h-4 w-4 shrink-0 text-walnut" />
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-bronze" />
                     <span>{benefit}</span>
                   </li>
                 ))}
@@ -124,7 +124,7 @@ export default async function ServiceDetailPage({
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact#consultation"
-                className="group inline-flex items-center gap-3 bg-charcoal px-8 py-4 text-xs font-medium uppercase tracking-[0.22em] text-ivory transition hover:bg-walnut"
+                className="group inline-flex items-center gap-3 bg-onyx px-8 py-4 text-xs font-medium uppercase tracking-[0.22em] text-porcelain transition hover:bg-espresso"
               >
                 Book a Consultation
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

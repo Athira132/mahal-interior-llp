@@ -1,30 +1,30 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Bodoni_Moda, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StickyContactButtons } from "@/components/layout/StickyContactButtons";
 import { SITE_CONFIG } from "@/data/site";
 
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
+const bodoniModa = Bodoni_Moda({
+  variable: "--font-bodoni",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   display: "swap",
 });
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+const instrumentSans = Instrument_Sans({
+  variable: "--font-instrument",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default: `${SITE_CONFIG.name} | Luxury Interior Designers in Kozhikode, Kerala`,
+    default: `${SITE_CONFIG.name} | Luxury Interior Architecture in Kozhikode, Kerala`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
@@ -102,9 +102,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${manrope.variable} h-full antialiased`}
+      className={`${bodoniModa.variable} ${instrumentSans.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-ivory text-charcoal selection:bg-champagne selection:text-charcoal">
+      <body className="flex min-h-full flex-col bg-porcelain text-onyx selection:bg-bronze selection:text-porcelain">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

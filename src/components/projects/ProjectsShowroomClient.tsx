@@ -62,14 +62,13 @@ export function ProjectsShowroomClient() {
     lightboxIndex !== null ? filteredPhotos[lightboxIndex] : null;
 
   return (
-    <section className="bg-soft-white py-16 sm:py-24">
-      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
-        {/* Mode Switcher */}
-        <div className="flex flex-col justify-between gap-6 border-b border-charcoal/15 pb-8 sm:flex-row sm:items-center">
+    <section className="bg-porcelain py-16 sm:py-24">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
+        <div className="flex flex-col justify-between gap-6 border-b border-onyx/15 pb-8 sm:flex-row sm:items-center">
           <div
             role="tablist"
             aria-label="Project Viewing Mode"
-            className="inline-flex border border-charcoal/20 bg-ivory p-1"
+            className="inline-flex border border-onyx/20 bg-limestone p-1"
           >
             <button
               type="button"
@@ -78,8 +77,8 @@ export function ProjectsShowroomClient() {
               onClick={() => setMode("videos")}
               className={`inline-flex items-center gap-2.5 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.2em] transition ${
                 mode === "videos"
-                  ? "bg-charcoal text-ivory"
-                  : "text-charcoal/75 hover:text-charcoal"
+                  ? "bg-onyx text-porcelain"
+                  : "text-espresso/80 hover:text-onyx"
               }`}
             >
               <Film className="h-3.5 w-3.5" />
@@ -92,8 +91,8 @@ export function ProjectsShowroomClient() {
               onClick={() => setMode("photos")}
               className={`inline-flex items-center gap-2.5 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.2em] transition ${
                 mode === "photos"
-                  ? "bg-charcoal text-ivory"
-                  : "text-charcoal/75 hover:text-charcoal"
+                  ? "bg-onyx text-porcelain"
+                  : "text-espresso/80 hover:text-onyx"
               }`}
             >
               <Grid className="h-3.5 w-3.5" />
@@ -101,14 +100,13 @@ export function ProjectsShowroomClient() {
             </button>
           </div>
 
-          <p className="text-xs uppercase tracking-[0.2em] text-charcoal/60">
+          <p className="text-xs uppercase tracking-[0.2em] text-espresso/65">
             {mode === "videos"
               ? `${PROJECT_VIDEOS.length} Completed Walkthroughs`
-              : `${filteredPhotos.length} Architectural Frames`}
+              : `${filteredPhotos.length} Executed Frames`}
           </p>
         </div>
 
-        {/* Mode 1: Video Walkthroughs */}
         {mode === "videos" && (
           <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8">
             {PROJECT_VIDEOS.map((project) => (
@@ -117,7 +115,7 @@ export function ProjectsShowroomClient() {
                   type="button"
                   onClick={() => setActiveVideo(project)}
                   aria-label={`Open full walkthrough for ${project.title}`}
-                  className="relative aspect-[9/16] w-full overflow-hidden border border-charcoal/15 bg-charcoal text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-walnut"
+                  className="relative aspect-[9/16] w-full overflow-hidden border border-onyx/15 bg-onyx text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze"
                 >
                   <ViewportVideo
                     src={project.videoSource}
@@ -126,20 +124,20 @@ export function ProjectsShowroomClient() {
                     ariaLabel={project.title}
                     className="h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/70 via-transparent to-transparent" />
-                  <div className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center border border-ivory/40 bg-charcoal/60 text-ivory backdrop-blur-sm transition group-hover:border-champagne group-hover:bg-champagne group-hover:text-charcoal">
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-onyx/75 via-transparent to-transparent" />
+                  <div className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center border border-porcelain/40 bg-onyx/65 text-porcelain backdrop-blur-sm transition group-hover:border-bronze group-hover:bg-bronze">
                     <Play className="ml-0.5 h-4 w-4" />
                   </div>
                 </button>
 
-                <div className="mt-5 border-b border-charcoal/10 pb-5">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-walnut">
+                <div className="mt-5 border-b border-onyx/10 pb-5">
+                  <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-bronze">
                     {project.category}
                   </p>
-                  <h2 className="mt-1.5 font-serif text-2xl font-light text-charcoal sm:text-3xl">
+                  <h2 className="mt-1.5 font-serif text-2xl text-onyx sm:text-3xl">
                     {project.title}
                   </h2>
-                  <p className="mt-2.5 text-sm leading-relaxed text-charcoal/75">
+                  <p className="mt-2.5 text-sm leading-relaxed text-espresso/75">
                     {project.description}
                   </p>
                 </div>
@@ -148,10 +146,8 @@ export function ProjectsShowroomClient() {
           </div>
         )}
 
-        {/* Mode 2: Editorial Photo Gallery */}
         {mode === "photos" && (
           <div className="mt-10">
-            {/* Category Filter */}
             <div className="mb-10 flex flex-wrap gap-2.5">
               {GALLERY_CATEGORIES.map((category) => {
                 const active = selectedCategory === category;
@@ -165,8 +161,8 @@ export function ProjectsShowroomClient() {
                     }}
                     className={`border px-4 py-2 text-xs uppercase tracking-[0.18em] transition ${
                       active
-                        ? "border-charcoal bg-charcoal text-ivory"
-                        : "border-charcoal/20 bg-ivory text-charcoal/80 hover:border-walnut hover:text-walnut"
+                        ? "border-onyx bg-onyx text-porcelain"
+                        : "border-onyx/20 bg-limestone text-espresso hover:border-onyx hover:text-onyx"
                     }`}
                   >
                     {category}
@@ -175,7 +171,6 @@ export function ProjectsShowroomClient() {
               })}
             </div>
 
-            {/* Editorial Masonry Layout */}
             <div className="columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
               {filteredPhotos.map((photo, index) => (
                 <div key={photo.id} className="break-inside-avoid">
@@ -183,7 +178,7 @@ export function ProjectsShowroomClient() {
                     type="button"
                     onClick={() => setLightboxIndex(index)}
                     aria-label={`View ${photo.title} in fullscreen`}
-                    className="group relative block w-full overflow-hidden border border-charcoal/10 bg-ivory text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-walnut"
+                    className="group relative block w-full overflow-hidden border border-onyx/10 bg-limestone text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze"
                   >
                     <div
                       className={`relative w-full ${
@@ -197,15 +192,15 @@ export function ProjectsShowroomClient() {
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                       />
-                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                      <div className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center border border-ivory/40 bg-charcoal/60 text-ivory opacity-0 backdrop-blur-sm transition group-hover:opacity-100">
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-onyx/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                      <div className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center border border-porcelain/40 bg-onyx/65 text-porcelain opacity-0 backdrop-blur-sm transition group-hover:opacity-100">
                         <Expand className="h-4 w-4" />
                       </div>
                       <div className="absolute inset-x-0 bottom-0 p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                        <p className="text-[10px] uppercase tracking-[0.22em] text-champagne">
+                        <p className="text-[10px] uppercase tracking-[0.22em] text-bronze">
                           {photo.category}
                         </p>
-                        <p className="mt-1 font-serif text-xl font-light text-ivory">
+                        <p className="mt-1 font-serif text-xl text-porcelain">
                           {photo.title}
                         </p>
                       </div>
@@ -218,13 +213,11 @@ export function ProjectsShowroomClient() {
         )}
       </div>
 
-      {/* Video Walkthrough Modal */}
       <VideoWalkthroughModal
         project={activeVideo}
         onClose={() => setActiveVideo(null)}
       />
 
-      {/* Accessible Fullscreen Photo Lightbox */}
       <AnimatePresence>
         {currentLightboxPhoto && lightboxIndex !== null && (
           <motion.div
@@ -234,14 +227,14 @@ export function ProjectsShowroomClient() {
             role="dialog"
             aria-modal="true"
             aria-label={currentLightboxPhoto.title}
-            className="fixed inset-0 z-[60] flex items-center justify-center bg-charcoal p-4 sm:p-8"
+            className="fixed inset-0 z-[60] flex items-center justify-center bg-onyx p-4 sm:p-8"
             onClick={() => setLightboxIndex(null)}
           >
             <button
               type="button"
               onClick={() => setLightboxIndex(null)}
               aria-label="Close photo lightbox"
-              className="absolute right-5 top-5 z-20 flex h-11 w-11 items-center justify-center border border-ivory/25 bg-charcoal/80 text-ivory transition hover:border-champagne hover:text-champagne"
+              className="absolute right-5 top-5 z-20 flex h-11 w-11 items-center justify-center border border-porcelain/25 bg-onyx text-porcelain transition hover:border-bronze hover:text-limestone"
             >
               <X className="h-5 w-5" />
             </button>
@@ -256,7 +249,7 @@ export function ProjectsShowroomClient() {
                 );
               }}
               aria-label="Previous photo"
-              className="absolute left-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-ivory/25 bg-charcoal/80 text-ivory transition hover:border-champagne hover:text-champagne sm:left-8"
+              className="absolute left-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-porcelain/25 bg-onyx text-porcelain transition hover:border-bronze hover:text-limestone sm:left-8"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -268,7 +261,7 @@ export function ProjectsShowroomClient() {
                 setLightboxIndex((lightboxIndex + 1) % filteredPhotos.length);
               }}
               aria-label="Next photo"
-              className="absolute right-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-ivory/25 bg-charcoal/80 text-ivory transition hover:border-champagne hover:text-champagne sm:right-8"
+              className="absolute right-4 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center border border-porcelain/25 bg-onyx text-porcelain transition hover:border-bronze hover:text-limestone sm:right-8"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
@@ -277,7 +270,7 @@ export function ProjectsShowroomClient() {
               className="relative flex max-h-[85vh] max-w-2xl flex-col items-center"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="relative aspect-[9/16] h-[72vh] max-h-[760px] w-auto overflow-hidden border border-ivory/15 bg-black">
+              <div className="relative aspect-[9/16] h-[72vh] max-h-[760px] w-auto overflow-hidden border border-porcelain/15 bg-black">
                 <Image
                   src={currentLightboxPhoto.src}
                   alt={currentLightboxPhoto.alt}
@@ -287,10 +280,10 @@ export function ProjectsShowroomClient() {
                 />
               </div>
               <div className="mt-4 text-center">
-                <p className="text-[11px] uppercase tracking-[0.24em] text-champagne">
+                <p className="text-[11px] uppercase tracking-[0.24em] text-bronze">
                   {currentLightboxPhoto.category}
                 </p>
-                <p className="mt-1 font-serif text-2xl font-light text-ivory">
+                <p className="mt-1 font-serif text-2xl text-porcelain">
                   {currentLightboxPhoto.title}
                 </p>
               </div>

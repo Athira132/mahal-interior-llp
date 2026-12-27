@@ -18,10 +18,9 @@ function CopyrightYear() {
 
 export function Footer() {
   return (
-    <footer className="border-t border-ivory/10 bg-charcoal text-ivory">
-      <div className="mx-auto max-w-[1440px] px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
-        {/* Top Row: Brand & Tagline */}
-        <div className="grid grid-cols-1 gap-12 border-b border-ivory/15 pb-14 lg:grid-cols-12">
+    <footer className="border-t border-bronze/20 bg-onyx text-porcelain">
+      <div className="mx-auto max-w-[1440px] px-5 py-16 sm:px-8 lg:px-14 lg:py-24">
+        <div className="grid grid-cols-1 gap-12 border-b border-porcelain/15 pb-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <Link href="/" className="inline-block">
               <div className="relative h-16 w-40">
@@ -34,59 +33,57 @@ export function Footer() {
                 />
               </div>
             </Link>
-            <p className="mt-5 font-serif text-2xl font-light italic tracking-wide text-champagne">
+            <p className="mt-6 font-serif text-2xl italic tracking-tight text-limestone sm:text-3xl">
               {SITE_CONFIG.secondaryTagline}
             </p>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-ivory/70">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-porcelain/65">
               {SITE_CONFIG.description}
             </p>
           </div>
 
-          {/* Quick Links */}
           <div className="lg:col-span-2">
-            <h3 className="text-[11px] font-medium uppercase tracking-[0.25em] text-champagne">
-              Navigation
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.25em] text-bronze">
+              Studio
             </h3>
-            <ul className="mt-5 space-y-3 text-sm text-ivory/80">
+            <ul className="mt-5 space-y-3 text-sm text-porcelain/75">
               <li>
-                <Link href="/" className="transition hover:text-champagne">
+                <Link href="/" className="transition hover:text-porcelain">
                   Home
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="transition hover:text-champagne">
+                <Link href="/about" className="transition hover:text-porcelain">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="transition hover:text-champagne">
+                <Link href="/services" className="transition hover:text-porcelain">
                   Services
                 </Link>
               </li>
               <li>
-                <Link href="/projects" className="transition hover:text-champagne">
+                <Link href="/projects" className="transition hover:text-porcelain">
                   Projects
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="transition hover:text-champagne">
+                <Link href="/contact" className="transition hover:text-porcelain">
                   Contact Us
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Services Links */}
           <div className="lg:col-span-2">
-            <h3 className="text-[11px] font-medium uppercase tracking-[0.25em] text-champagne">
-              Services
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.25em] text-bronze">
+              Disciplines
             </h3>
-            <ul className="mt-5 space-y-3 text-sm text-ivory/80">
+            <ul className="mt-5 space-y-3 text-sm text-porcelain/75">
               {SERVICES.map((service) => (
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="transition hover:text-champagne"
+                    className="transition hover:text-porcelain"
                   >
                     {service.title}
                   </Link>
@@ -95,24 +92,23 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact Details */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] font-medium uppercase tracking-[0.25em] text-champagne">
+            <h3 className="text-[11px] font-medium uppercase tracking-[0.25em] text-bronze">
               Showroom & Contact
             </h3>
-            <ul className="mt-5 space-y-4 text-sm text-ivory/80">
+            <ul className="mt-5 space-y-4 text-sm text-porcelain/75">
               <li className="flex items-start gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-champagne" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-bronze" />
                 <span>{SITE_CONFIG.address}</span>
               </li>
               <li className="flex items-start gap-3">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-champagne" />
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-bronze" />
                 <div className="flex flex-col gap-1">
                   {SITE_CONFIG.phones.map((phone) => (
                     <a
                       key={phone.raw}
                       href={phone.href}
-                      className="transition hover:text-champagne"
+                      className="transition hover:text-porcelain"
                     >
                       {phone.display}
                     </a>
@@ -120,10 +116,10 @@ export function Footer() {
                 </div>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="h-4 w-4 shrink-0 text-champagne" />
+                <Mail className="h-4 w-4 shrink-0 text-bronze" />
                 <a
                   href={SITE_CONFIG.emailHref}
-                  className="transition hover:text-champagne"
+                  className="transition hover:text-porcelain"
                 >
                   {SITE_CONFIG.email}
                 </a>
@@ -135,7 +131,7 @@ export function Footer() {
                 href={SITE_CONFIG.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 border border-ivory/20 px-3.5 py-2 text-xs uppercase tracking-[0.16em] text-ivory transition hover:border-champagne hover:text-champagne"
+                className="inline-flex items-center gap-2 border border-porcelain/20 px-3.5 py-2 text-xs uppercase tracking-[0.16em] text-porcelain transition hover:border-bronze hover:text-limestone"
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -157,7 +153,7 @@ export function Footer() {
                 href={SITE_CONFIG.social.googleBusiness}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 border border-ivory/20 px-3.5 py-2 text-xs uppercase tracking-[0.16em] text-ivory transition hover:border-champagne hover:text-champagne"
+                className="inline-flex items-center gap-1.5 border border-porcelain/20 px-3.5 py-2 text-xs uppercase tracking-[0.16em] text-porcelain transition hover:border-bronze hover:text-limestone"
               >
                 Directions
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -166,12 +162,11 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom Copyright */}
-        <div className="flex flex-col items-start justify-between gap-4 pt-8 text-xs text-ivory/55 sm:flex-row sm:items-center">
+        <div className="flex flex-col items-start justify-between gap-4 pt-8 text-xs text-porcelain/50 sm:flex-row sm:items-center">
           <p>
             © <CopyrightYear /> {SITE_CONFIG.name}. All rights reserved.
           </p>
-          <p className="tracking-[0.14em] uppercase text-ivory/45">
+          <p className="uppercase tracking-[0.18em] text-porcelain/40">
             Nadapuram • Kallachi • Kozhikode • Kerala
           </p>
         </div>

@@ -52,33 +52,34 @@ export default function AboutPage() {
         eyebrow="About MAHAL INTERIOR LLP"
         title="Seventeen Years of Architectural Craft."
         subtitle="Based in Nadapuram, Kallachi, Kozhikode, we deliver refined residential and commercial interiors across Kerala with precision and enduring care."
-        image="/images/posters/dining-interior.webp"
-        imageAlt="Double-height dining and staircase interior executed by MAHAL INTERIOR LLP"
+        image="/images/concept/commercial.jpg"
+        imageAlt="Contemporary architectural interior gallery concept for MAHAL INTERIOR LLP"
+        isIllustrative
       />
 
       {/* Company Introduction & Philosophy */}
-      <section className="bg-soft-white py-20 sm:py-28">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-center lg:gap-16 lg:px-12">
+      <section className="bg-porcelain py-20 sm:py-28">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-center lg:gap-16 lg:px-14">
           <div className="lg:col-span-6">
             <FadeIn>
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-walnut">
+              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
                 Who We Are
               </p>
             </FadeIn>
             <MaskedHeading
               as="h2"
-              className="mt-3 font-serif text-4xl font-light text-charcoal sm:text-5xl"
+              className="mt-3 font-serif text-4xl tracking-[-0.02em] text-onyx sm:text-5xl"
             >
               Spaces Built on Experience and Execution.
             </MaskedHeading>
             <FadeIn delay={0.12}>
-              <div className="my-7 h-px w-16 bg-champagne" />
-              <p className="text-base leading-relaxed text-charcoal/80 sm:text-lg">
+              <div className="my-7 h-px w-16 bg-bronze" />
+              <p className="text-base leading-relaxed text-espresso/85 sm:text-lg">
                 With 17 years of industry experience, MAHAL INTERIOR LLP
                 combines architectural sensibility, material knowledge, and
                 in-house execution to deliver over 200 projects annually.
               </p>
-              <p className="mt-5 text-base leading-relaxed text-charcoal/75 sm:text-lg">
+              <p className="mt-5 text-base leading-relaxed text-espresso/75 sm:text-lg">
                 Our portfolio spans private luxury homes and modern apartments
                 as well as resorts, hotels, hospitals, and shopping malls—each
                 space approached with respect for proportion, lighting, and
@@ -88,7 +89,7 @@ export default function AboutPage() {
             <FadeIn delay={0.2} className="mt-8">
               <Link
                 href="/projects"
-                className="group inline-flex items-center gap-3 border border-charcoal px-7 py-3.5 text-xs font-medium uppercase tracking-[0.22em] text-charcoal transition hover:bg-charcoal hover:text-ivory"
+                className="group inline-flex items-center gap-3 border border-onyx bg-onyx px-7 py-3.5 text-xs font-medium uppercase tracking-[0.22em] text-porcelain transition hover:bg-espresso"
               >
                 Explore Completed Projects
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -99,25 +100,31 @@ export default function AboutPage() {
           <div className="lg:col-span-6">
             <div className="grid grid-cols-12 gap-4 sm:gap-6">
               <CurtainReveal className="col-span-6">
-                <div className="relative aspect-[9/16] w-full overflow-hidden bg-ivory">
+                <div className="relative aspect-[9/16] w-full overflow-hidden border border-onyx/10 bg-limestone">
                   <Image
                     src="/images/projects/luxury-bedroom-2.webp"
-                    alt="Mirrored wardrobe and tailored bedroom drapery by MAHAL INTERIOR LLP"
+                    alt="Executed mirrored wardrobe and tailored bedroom drapery by MAHAL INTERIOR LLP"
                     fill
                     sizes="(max-width: 1024px) 48vw, 24vw"
                     className="object-cover"
                   />
+                  <span className="absolute bottom-2.5 left-2.5 bg-onyx/85 px-2.5 py-1 text-[9px] uppercase tracking-[0.2em] text-porcelain">
+                    Executed Work
+                  </span>
                 </div>
               </CurtainReveal>
               <CurtainReveal delay={0.12} className="col-span-6 mt-8 sm:mt-12">
-                <div className="relative aspect-[9/16] w-full overflow-hidden bg-ivory">
+                <div className="relative aspect-[9/16] w-full overflow-hidden border border-onyx/10 bg-limestone">
                   <Image
                     src="/images/posters/modular-kitchen.webp"
-                    alt="Contemporary handleless modular kitchen by MAHAL INTERIOR LLP"
+                    alt="Executed contemporary handleless modular kitchen by MAHAL INTERIOR LLP"
                     fill
                     sizes="(max-width: 1024px) 48vw, 24vw"
                     className="object-cover"
                   />
+                  <span className="absolute bottom-2.5 left-2.5 bg-onyx/85 px-2.5 py-1 text-[9px] uppercase tracking-[0.2em] text-porcelain">
+                    Executed Work
+                  </span>
                 </div>
               </CurtainReveal>
             </div>
@@ -126,32 +133,32 @@ export default function AboutPage() {
       </section>
 
       {/* Four Pillars */}
-      <section className="border-t border-charcoal/10 bg-ivory py-20 sm:py-28">
-        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+      <section className="border-t border-onyx/10 bg-limestone py-20 sm:py-28">
+        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
           <div className="max-w-2xl">
             <FadeIn>
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-walnut">
+              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
                 Our Approach
               </p>
             </FadeIn>
             <MaskedHeading
               as="h2"
-              className="mt-3 font-serif text-4xl font-light text-charcoal sm:text-5xl"
+              className="mt-3 font-serif text-4xl tracking-[-0.02em] text-onyx sm:text-5xl"
             >
               Craftsmanship, Workforce & Care.
             </MaskedHeading>
           </div>
 
-          <div className="mt-14 grid grid-cols-1 gap-10 border-t border-charcoal/15 pt-12 md:grid-cols-2 lg:gap-14">
+          <div className="mt-14 grid grid-cols-1 gap-10 border-t border-onyx/15 pt-12 md:grid-cols-2 lg:gap-14">
             {PILLARS.map((pillar, idx) => (
               <FadeIn key={pillar.number} delay={idx * 0.08}>
-                <span className="text-xs font-medium tracking-[0.24em] text-champagne">
+                <span className="text-xs font-medium tracking-[0.24em] text-bronze">
                   {pillar.number}
                 </span>
-                <h3 className="mt-2 font-serif text-3xl font-light text-charcoal">
+                <h3 className="mt-2 font-serif text-3xl text-onyx">
                   {pillar.title}
                 </h3>
-                <p className="mt-3 max-w-lg text-base leading-relaxed text-charcoal/75">
+                <p className="mt-3 max-w-lg text-base leading-relaxed text-espresso/80">
                   {pillar.description}
                 </p>
               </FadeIn>
@@ -163,22 +170,22 @@ export default function AboutPage() {
       <StrengthSection />
 
       {/* Company Vision */}
-      <section className="border-t border-charcoal/10 bg-soft-white py-20 sm:py-28">
+      <section className="border-t border-onyx/10 bg-porcelain py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-5 text-center sm:px-8">
           <FadeIn>
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-walnut">
+            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
               {SITE_CONFIG.vision.heading}
             </p>
           </FadeIn>
           <MaskedHeading
             as="h2"
-            className="mt-4 font-serif text-4xl font-light leading-tight text-charcoal sm:text-6xl"
+            className="mt-4 font-serif text-4xl leading-tight tracking-[-0.02em] text-onyx sm:text-6xl"
           >
             {SITE_CONFIG.vision.statement}
           </MaskedHeading>
           <FadeIn delay={0.15}>
-            <div className="mx-auto my-7 h-px w-16 bg-champagne" />
-            <p className="text-base leading-relaxed text-charcoal/75 sm:text-lg">
+            <div className="mx-auto my-7 h-px w-16 bg-bronze" />
+            <p className="text-base leading-relaxed text-espresso/80 sm:text-lg">
               {SITE_CONFIG.secondaryTagline}
             </p>
           </FadeIn>

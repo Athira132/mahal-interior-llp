@@ -1,38 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  --ivory: #f8f5ef;
-  --soft-white: #faf8f5;
-  --taupe: #b5a393;
-  --walnut: #624839;
-  --champagne: #bba477;
-  --charcoal: #252321;
-  --background: #f8f5ef;
-  --foreground: #252321;
+  --limestone: #e9e5dc;
+  --porcelain: #faf9f6;
+  --espresso: #302923;
+  --bronze: #927b60;
+  --onyx: #191919;
+  --background: #faf9f6;
+  --foreground: #191919;
 }
 
 @theme inline {
-  --color-ivory: #f8f5ef;
-  --color-soft-white: #faf8f5;
-  --color-taupe: #b5a393;
-  --color-walnut: #624839;
-  --color-champagne: #bba477;
-  --color-charcoal: #252321;
+  --color-limestone: #e9e5dc;
+  --color-porcelain: #faf9f6;
+  --color-espresso: #302923;
+  --color-bronze: #927b60;
+  --color-onyx: #191919;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: var(--font-bodoni), "Bodoni Moda", Georgia, serif;
+  --font-sans: var(--font-instrument), "Instrument Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
-  background-color: #f8f5ef;
-  color: #252321;
+  background-color: #faf9f6;
+  color: #191919;
 }
 
 body {
-  background-color: #f8f5ef;
-  color: #252321;
+  background-color: #faf9f6;
+  color: #191919;
   font-family: var(--font-sans);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -40,25 +38,24 @@ body {
 }
 
 ::selection {
-  background-color: #bba477;
-  color: #252321;
+  background-color: #927b60;
+  color: #faf9f6;
 }
 
-/* Thin architectural scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 5px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f8f5ef;
+  background: #e9e5dc;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #b5a393;
+  background: #927b60;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #624839;
+  background: #302923;
 }
 
 @media (prefers-reduced-motion: reduce) {

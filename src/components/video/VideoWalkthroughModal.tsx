@@ -82,7 +82,7 @@ export function VideoWalkthroughModal({
           role="dialog"
           aria-modal="true"
           aria-labelledby="walkthrough-modal-title"
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-charcoal/98 p-4 backdrop-blur-md md:p-8"
+          className="fixed inset-0 z-[60] flex items-center justify-center bg-onyx/95 p-4 backdrop-blur-md md:p-8"
           onClick={onClose}
         >
           <motion.div
@@ -90,21 +90,19 @@ export function VideoWalkthroughModal({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="relative grid w-full max-w-5xl grid-cols-1 overflow-hidden border border-ivory/15 bg-charcoal text-ivory shadow-2xl md:grid-cols-12"
+            className="relative grid w-full max-w-5xl grid-cols-1 overflow-hidden border border-porcelain/15 bg-onyx text-porcelain shadow-2xl md:grid-cols-12"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Close Button */}
             <button
               ref={closeButtonRef}
               type="button"
               onClick={onClose}
               aria-label="Close video walkthrough"
-              className="absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center border border-ivory/25 bg-charcoal/80 text-ivory transition-colors hover:border-champagne hover:text-champagne focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne"
+              className="absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center border border-porcelain/25 bg-onyx/80 text-porcelain transition-colors hover:border-bronze hover:text-limestone focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bronze"
             >
               <X className="h-5 w-5" />
             </button>
 
-            {/* Portrait Video Player */}
             <div
               ref={playerContainerRef}
               className="relative flex items-center justify-center bg-black md:col-span-6 lg:col-span-5"
@@ -124,13 +122,12 @@ export function VideoWalkthroughModal({
                   className="h-full w-full cursor-pointer object-cover"
                 />
 
-                {/* Custom Accessible Video Controls */}
                 <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4">
                   <button
                     type="button"
                     onClick={togglePlay}
                     aria-label={isPlaying ? "Pause walkthrough" : "Play walkthrough"}
-                    className="flex items-center gap-2 border border-ivory/30 bg-charcoal/70 px-3 py-1.5 text-xs uppercase tracking-[0.18em] text-ivory transition hover:border-champagne hover:text-champagne"
+                    className="flex items-center gap-2 border border-porcelain/30 bg-onyx/70 px-3 py-1.5 text-xs uppercase tracking-[0.18em] text-porcelain transition hover:border-bronze hover:text-limestone"
                   >
                     {isPlaying ? (
                       <>
@@ -151,7 +148,7 @@ export function VideoWalkthroughModal({
                     aria-label={
                       isFullscreen ? "Exit fullscreen" : "Enter fullscreen"
                     }
-                    className="flex h-8 w-8 items-center justify-center border border-ivory/30 bg-charcoal/70 text-ivory transition hover:border-champagne hover:text-champagne"
+                    className="flex h-8 w-8 items-center justify-center border border-porcelain/30 bg-onyx/70 text-porcelain transition hover:border-bronze hover:text-limestone"
                   >
                     {isFullscreen ? (
                       <Minimize2 className="h-4 w-4" />
@@ -163,34 +160,33 @@ export function VideoWalkthroughModal({
               </div>
             </div>
 
-            {/* Project Editorial Details */}
             <div className="flex flex-col justify-between p-6 md:col-span-6 md:p-10 lg:col-span-7">
               <div>
-                <p className="text-xs font-medium uppercase tracking-[0.26em] text-champagne">
+                <p className="text-xs font-medium uppercase tracking-[0.26em] text-bronze">
                   {project.category}
                 </p>
                 <h3
                   id="walkthrough-modal-title"
-                  className="mt-3 font-serif text-3xl font-light leading-tight text-ivory md:text-4xl"
+                  className="mt-3 font-serif text-3xl leading-tight text-porcelain md:text-4xl"
                 >
                   {project.title}
                 </h3>
-                <div className="my-6 h-px w-16 bg-champagne/50" />
-                <p className="text-sm leading-relaxed text-ivory/80 md:text-base">
+                <div className="my-6 h-px w-16 bg-bronze/60" />
+                <p className="text-sm leading-relaxed text-limestone/80 md:text-base">
                   {project.description}
                 </p>
 
                 <div className="mt-8">
-                  <p className="text-xs uppercase tracking-[0.22em] text-taupe">
+                  <p className="text-xs uppercase tracking-[0.22em] text-bronze">
                     Architectural Details
                   </p>
                   <ul className="mt-4 space-y-2.5">
                     {project.highlights.map((item) => (
                       <li
                         key={item}
-                        className="flex items-start gap-3 text-sm text-ivory/85"
+                        className="flex items-start gap-3 text-sm text-limestone/85"
                       >
-                        <span className="mt-2 h-1 w-1 shrink-0 bg-champagne" />
+                        <span className="mt-2 h-1 w-1 shrink-0 bg-bronze" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -198,17 +194,17 @@ export function VideoWalkthroughModal({
                 </div>
               </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-ivory/10 pt-6">
+              <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-porcelain/10 pt-6">
                 <a
                   href="/contact#consultation"
-                  className="inline-flex items-center justify-center bg-champagne px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-charcoal transition hover:bg-ivory"
+                  className="inline-flex items-center justify-center bg-porcelain px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-onyx transition hover:bg-limestone"
                 >
                   Book a Consultation
                 </a>
                 <button
                   type="button"
                   onClick={onClose}
-                  className="inline-flex items-center justify-center border border-ivory/25 px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-ivory transition hover:border-champagne hover:text-champagne"
+                  className="inline-flex items-center justify-center border border-porcelain/25 px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-porcelain transition hover:border-bronze hover:text-limestone"
                 >
                   Close
                 </button>
