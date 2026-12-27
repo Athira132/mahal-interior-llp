@@ -33,7 +33,7 @@ export function PageHero({
             initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: EASE }}
-            className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze"
+            className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx"
           >
             {eyebrow}
           </motion.p>
@@ -57,7 +57,7 @@ export function PageHero({
             initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.25, ease: EASE }}
-            className="max-w-xl text-base leading-relaxed text-espresso/85 sm:text-lg"
+            className="max-w-xl text-base leading-relaxed text-espresso sm:text-lg"
           >
             {subtitle}
           </motion.p>

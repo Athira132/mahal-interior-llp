@@ -24,13 +24,11 @@ export const SERVICES: ServiceItem[] = [
       "Premium residential and commercial interior design solutions tailored to individual spaces.",
     fullDescription:
       "From private residences and luxury apartments to resorts, hotels, hospitals, and shopping malls across Kerala, MAHAL INTERIOR LLP delivers cohesive turnkey interior architecture. Every space is planned around natural light, circulation, material longevity, and refined proportion.",
-    heroImage: "/images/concept/living-room.jpg",
-    heroImageIsIllustrative: true,
-    secondaryImage: "/images/concept/dining-room.jpg",
-    secondaryImageIsIllustrative: true,
+    heroImage: "/images/supplied/S1ecaMLg.webp",
+    secondaryImage: "/images/supplied/N5D4vzvV.webp",
     benefits: [
       "End-to-end residential and commercial spatial planning",
-      "Cohesive material palettes in timber, limestone, stone, and soft furnishings",
+      "Cohesive material palettes in timber, stone, metal, and soft furnishings",
       "Execution by 100+ skilled in-house craftsmen and site supervisors",
       "Backed by our dedicated post-handover maintenance team",
     ],
@@ -40,7 +38,7 @@ export const SERVICES: ServiceItem[] = [
       "Custom joinery & millwork",
       "Turnkey site execution",
     ],
-    relatedProjectId: "dining-staircase",
+    relatedProjectId: "modern-residence-architecture",
     seoTitle: "Interior Design in Kozhikode & Nadapuram | MAHAL INTERIOR LLP",
     seoDescription:
       "Bespoke residential and commercial interior design solutions in Nadapuram, Kallachi, and Kozhikode, Kerala by MAHAL INTERIOR LLP.",
@@ -52,11 +50,9 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Contemporary modular kitchens combining functionality, elegance and efficient storage solutions.",
     fullDescription:
-      "Engineered for everyday ergonomics and architectural calm, our modular kitchens pair handleless matte and smoked timber finishes, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
-    heroImage: "/images/concept/modular-kitchen.jpg",
-    heroImageIsIllustrative: true,
-    secondaryImage: "/images/posters/modular-kitchen.webp",
-    secondaryImageIsIllustrative: false,
+      "Engineered for everyday ergonomics and architectural calm, our modular kitchens pair handleless matte and timber finishes, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
+    heroImage: "/images/supplied/BzU6LQLb.webp",
+    secondaryImage: "/images/posters/project-walkthrough-2.webp",
     benefits: [
       "Ergonomic L-shaped, U-shaped, parallel, and island kitchen layouts",
       "Moisture-resistant carcasses and precision edge-banded shutters",
@@ -81,13 +77,11 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Customized bedroom furniture, wardrobes and sophisticated interior finishes.",
     fullDescription:
-      "Designed as tranquil private sanctuaries, our bedroom interiors integrate custom upholstered beds, fluted headboard wall panelling, mirrored or bronze-glass full-height wardrobes, bedside joinery, and layered ambient lighting.",
-    heroImage: "/images/concept/bedroom.jpg",
-    heroImageIsIllustrative: true,
-    secondaryImage: "/images/concept/wardrobes.jpg",
-    secondaryImageIsIllustrative: true,
+      "Designed as tranquil private sanctuaries, our bedroom interiors integrate custom upholstered beds, fluted headboard wall panelling, mirrored or matte full-height wardrobes, bedside joinery, and layered ambient lighting.",
+    heroImage: "/images/supplied/DJs1x69X.webp",
+    secondaryImage: "/images/supplied/4TfbLAzN.webp",
     benefits: [
-      "Floor-to-ceiling wardrobes with mirrored, smoked glass, or matte finishes",
+      "Floor-to-ceiling wardrobes with mirrored, glass, or matte finishes",
       "Bespoke headboards, fluted panelling, and acoustic softness",
       "Optimized internal wardrobe organizers for effortless daily living",
       "Warm indirect lighting for restful evening ambiance",
@@ -111,10 +105,8 @@ export const SERVICES: ServiceItem[] = [
       "Visualize interior concepts, materials and layouts before project execution.",
     fullDescription:
       "Eliminate guesswork before site work begins. Our 3D visualization studio translates floor plans into photorealistic views, allowing you to review proportions, lighting moods, ceiling profiles, and material combinations with complete clarity.",
-    heroImage: "/images/editorial/design-studio-materials.jpg",
-    heroImageIsIllustrative: true,
-    secondaryImage: "/images/concept/commercial.jpg",
-    secondaryImageIsIllustrative: true,
+    heroImage: "/images/supplied/qjiQuytg.webp",
+    secondaryImage: "/images/supplied/HTskJact.webp",
     benefits: [
       "True-to-scale spatial previews before fabrication starts",
       "Accurate comparison of veneers, laminates, stones, and paint tones",
@@ -139,10 +131,8 @@ export const SERVICES: ServiceItem[] = [
       "Elegant curtains and window treatments that enhance the character of interior spaces.",
     fullDescription:
       "Window treatments soften architectural lines and shape natural daylight. We tailor full-height sheer and blackout drapery, concealed ceiling tracks, and motorized or manual blinds that harmonize with your room palette.",
-    heroImage: "/images/concept/curtains.jpg",
-    heroImageIsIllustrative: true,
-    secondaryImage: "/images/projects/luxury-bedroom-2.webp",
-    secondaryImageIsIllustrative: false,
+    heroImage: "/images/supplied/HTskJact.webp",
+    secondaryImage: "/images/supplied/aExupUBg.webp",
     benefits: [
       "Full-height ripple-fold and pleated drapery tailored to window proportions",
       "Layered sheer and blackout fabrics for privacy and daylight control",
@@ -155,7 +145,7 @@ export const SERVICES: ServiceItem[] = [
       "Concealed track & rod installation",
       "Steaming & final drape dressing",
     ],
-    relatedProjectId: "contemporary-bedroom",
+    relatedProjectId: "upholstered-bedroom-suite",
     seoTitle: "Luxury Curtains & Window Treatments in Kozhikode | MAHAL INTERIOR LLP",
     seoDescription:
       "Custom full-height curtains, sheer drapery, and architectural window treatments in Nadapuram and Kozhikode.",
@@ -167,11 +157,9 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Stylish and functional staircase handrails that complement architectural design.",
     fullDescription:
-      "A staircase is often the sculptural centerpiece of a home or commercial lobby. We craft durable, architecturally aligned handrails combining seasoned espresso-toned timber, matte onyx steel balusters, and clean-line detailing.",
-    heroImage: "/images/concept/handrails.jpg",
-    heroImageIsIllustrative: true,
-    secondaryImage: "/images/projects/dining-interior-1.webp",
-    secondaryImageIsIllustrative: false,
+      "A staircase is often the sculptural centerpiece of a home or commercial lobby. We craft durable, architecturally aligned handrails combining seasoned timber, matte-black steel balusters, and clean-line detailing.",
+    heroImage: "/images/posters/project-walkthrough-3.webp",
+    secondaryImage: "/images/posters/dining-interior.webp",
     benefits: [
       "Precision-aligned timber top rails with powder-coated metal spindles",
       "Custom profiles matched to staircase treads and gallery landings",
@@ -184,7 +172,7 @@ export const SERVICES: ServiceItem[] = [
       "Structural anchoring & finishing",
       "Final polish & safety inspection",
     ],
-    relatedProjectId: "dining-staircase",
+    relatedProjectId: "floating-timber-staircase",
     seoTitle: "Staircase Handrails & Balustrades in Kozhikode | MAHAL INTERIOR LLP",
     seoDescription:
       "Custom architectural staircase handrails in wood and metal for homes and commercial spaces in Kozhikode, Kerala.",
@@ -197,10 +185,8 @@ export const SERVICES: ServiceItem[] = [
       "Modern ceiling solutions incorporating elegant finishes and architectural lighting.",
     fullDescription:
       "Architectural ceilings define volume, conceal services, and cast warm ambient glow across walls and cabinetry. We design and execute minimalist gypsum, coffered, and timber-accented ceilings with recessed spotlights and indirect LED strips.",
-    heroImage: "/images/concept/ceiling.jpg",
-    heroImageIsIllustrative: true,
+    heroImage: "/images/supplied/aExupUBg.webp",
     secondaryImage: "/images/projects/modular-kitchen-2.webp",
-    secondaryImageIsIllustrative: false,
     benefits: [
       "Clean minimalist profiles with concealed LED cove illumination",
       "Recessed architectural downlights and spotlight zoning",
@@ -213,7 +199,7 @@ export const SERVICES: ServiceItem[] = [
       "Cove & recessed fixture coordination",
       "Seamless putty & matte finish painting",
     ],
-    relatedProjectId: "modular-kitchen",
+    relatedProjectId: "classic-dining-coffered-ceiling",
     seoTitle: "Ceiling Design in Nadapuram & Kozhikode | MAHAL INTERIOR LLP",
     seoDescription:
       "Modern false ceiling design with architectural cove lighting in Nadapuram, Kallachi, and Kozhikode by MAHAL INTERIOR LLP.",

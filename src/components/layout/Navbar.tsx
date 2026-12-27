@@ -86,14 +86,14 @@ export function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`relative py-1 text-[11px] font-medium uppercase tracking-[0.24em] transition-colors duration-300 ${
+                  className={`relative py-1 text-[11px] font-semibold uppercase tracking-[0.22em] transition-colors duration-300 ${
                     overDarkHero
                       ? isActive
                         ? "text-porcelain"
-                        : "text-porcelain/75 hover:text-porcelain"
+                        : "text-porcelain/90 hover:text-porcelain"
                       : isActive
-                        ? "text-espresso"
-                        : "text-onyx/70 hover:text-onyx"
+                        ? "text-onyx"
+                        : "text-espresso hover:text-onyx"
                   }`}
                 >
                   {link.label}

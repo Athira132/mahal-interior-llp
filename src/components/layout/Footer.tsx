@@ -36,7 +36,7 @@ export function Footer() {
             <p className="mt-6 font-serif text-2xl italic tracking-tight text-limestone sm:text-3xl">
               {SITE_CONFIG.secondaryTagline}
             </p>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-porcelain/65">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-porcelain/85">
               {SITE_CONFIG.description}
             </p>
           </div>
@@ -162,11 +162,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col items-start justify-between gap-4 pt-8 text-xs text-porcelain/50 sm:flex-row sm:items-center">
+        <div className="flex flex-col items-start justify-between gap-4 pt-8 text-xs text-porcelain/75 sm:flex-row sm:items-center">
           <p>
             © <CopyrightYear /> {SITE_CONFIG.name}. All rights reserved.
           </p>
-          <p className="uppercase tracking-[0.18em] text-porcelain/40">
+          <p className="uppercase tracking-[0.18em] text-porcelain/70">
             Nadapuram • Kallachi • Kozhikode • Kerala
           </p>
         </div>

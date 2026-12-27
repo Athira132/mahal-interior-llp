@@ -24,9 +24,8 @@ export default function ServicesPage() {
         eyebrow="Our Services"
         title="Crafted for Every Space."
         subtitle="Seven specialized architectural and interior disciplines executed under one roof—from 3D visualization to bespoke cabinetry, drapery, handrails, and ceilings."
-        image="/images/concept/modular-kitchen.jpg"
-        imageAlt="Bespoke modular kitchen architectural concept"
-        isIllustrative
+        image="/images/supplied/BzU6LQLb.webp"
+        imageAlt="Open-plan living room and modular kitchen crafted by MAHAL INTERIOR LLP"
       />
 
       <section className="bg-porcelain py-20 sm:py-28">
@@ -71,14 +70,14 @@ export default function ServicesPage() {
                   }`}
                 >
                   <FadeIn>
-                    <span className="text-xs font-medium tracking-[0.26em] text-bronze">
+                    <span className="text-xs font-semibold tracking-[0.26em] text-onyx">
                       {service.number}
                     </span>
                     <h2 className="mt-2 font-serif text-4xl tracking-[-0.02em] text-onyx sm:text-5xl">
                       {service.title}
                     </h2>
-                    <div className="my-6 h-px w-14 bg-bronze" />
-                    <p className="text-base leading-relaxed text-espresso/85 sm:text-lg">
+                    <div className="my-6 h-px w-14 bg-onyx" />
+                    <p className="text-base leading-relaxed text-espresso sm:text-lg">
                       {service.fullDescription}
                     </p>
 

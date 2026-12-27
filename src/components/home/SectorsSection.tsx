@@ -20,15 +20,12 @@ export function SectorsSection() {
             <CurtainReveal>
               <ParallaxFrame offset={20} className="relative aspect-[16/10] w-full bg-porcelain">
                 <Image
-                  src="/images/concept/resort-hotel.jpg"
-                  alt="Illustrative resort and hospitality interior architectural concept"
+                  src="/images/supplied/N5D4vzvV.webp"
+                  alt="MAHAL INTERIOR LLP dining and backlit oval mirror vanity interior"
                   fill
                   sizes="(max-width: 1024px) 100vw, 58vw"
                   className="object-cover"
                 />
-                <span className="absolute bottom-3 left-3 bg-onyx/85 px-3 py-1.5 text-[10px] uppercase tracking-[0.2em] text-porcelain">
-                  Illustrative Architectural Concept
-                </span>
               </ParallaxFrame>
             </CurtainReveal>
           </div>
@@ -36,7 +33,7 @@ export function SectorsSection() {
           {/* Sectors Directory */}
           <div className="lg:col-span-5">
             <FadeIn>
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
                 05 — Residential & Commercial
               </p>
             </FadeIn>
@@ -47,7 +44,7 @@ export function SectorsSection() {
               Expertise Across Every Scale.
             </MaskedHeading>
             <FadeIn delay={0.1}>
-              <p className="mt-4 text-sm leading-relaxed text-espresso/80 sm:text-base">
+              <p className="mt-4 text-sm leading-relaxed text-espresso sm:text-base">
                 From private residences to high-traffic hospitality and retail
                 destinations, our engineering and design teams tailor every
                 specification to its environment.
@@ -64,7 +61,7 @@ export function SectorsSection() {
                   <h3 className="font-serif text-2xl text-onyx">
                     {sector.name}
                   </h3>
-                  <p className="text-xs text-espresso/75 sm:text-right">
+                  <p className="text-xs text-espresso sm:text-right">
                     {sector.note}
                   </p>
                 </FadeIn>

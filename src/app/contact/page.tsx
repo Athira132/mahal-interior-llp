@@ -20,9 +20,8 @@ export default function ContactPage() {
         eyebrow="Contact Us"
         title="Let's Create Something Extraordinary."
         subtitle="Visit our studio in Nadapuram, Kallachi, Kozhikode, or reach out directly to discuss your residential or commercial interior project."
-        image="/images/concept/handrails.jpg"
-        imageAlt="Architectural staircase and limestone gallery concept"
-        isIllustrative
+        image="/images/supplied/N5D4vzvV.webp"
+        imageAlt="Dining room and backlit oval mirror vanity interior by MAHAL INTERIOR LLP"
       />
 
       <section id="consultation" className="bg-porcelain py-20 sm:py-28">
@@ -39,9 +38,9 @@ export default function ContactPage() {
 
             <div className="space-y-6 text-sm text-espresso/85">
               <div className="flex items-start gap-4">
-                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-bronze" />
+                <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-onyx" />
                 <div>
-                  <p className="text-xs font-medium uppercase tracking-[0.2em] text-onyx/55">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-espresso">
                     Address
                   </p>
                   <p className="mt-1 text-base text-onyx">
@@ -51,9 +50,9 @@ export default function ContactPage() {
               </div>
 
               <div className="flex items-start gap-4">
-                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-bronze" />
+                <Phone className="mt-0.5 h-5 w-5 shrink-0 text-onyx" />
                 <div>
-                  <p className="text-xs font-medium uppercase tracking-[0.2em] text-onyx/55">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-espresso">
                     Phone Numbers
                   </p>
                   <div className="mt-1 flex flex-col gap-1">
@@ -61,7 +60,7 @@ export default function ContactPage() {
                       <a
                         key={phone.raw}
                         href={phone.href}
-                        className="text-base font-medium text-onyx transition hover:text-bronze"
+                        className="text-base font-medium text-onyx transition hover:text-espresso"
                       >
                         {phone.display}
                       </a>
@@ -71,14 +70,14 @@ export default function ContactPage() {
               </div>
 
               <div className="flex items-start gap-4">
-                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-bronze" />
+                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-onyx" />
                 <div>
-                  <p className="text-xs font-medium uppercase tracking-[0.2em] text-onyx/55">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-espresso">
                     Email
                   </p>
                   <a
                     href={SITE_CONFIG.emailHref}
-                    className="mt-1 block text-base text-onyx transition hover:text-bronze"
+                    className="mt-1 block text-base text-onyx transition hover:text-espresso"
                   >
                     {SITE_CONFIG.email}
                   </a>

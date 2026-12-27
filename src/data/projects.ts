@@ -2,6 +2,7 @@ export type ProjectCategory =
   | "Bedrooms"
   | "Modular Kitchens"
   | "Dining & Staircases"
+  | "Living Spaces"
   | "Wardrobes"
   | "Handrails"
   | "Ceiling & Lighting";
@@ -28,14 +29,11 @@ export interface GalleryPhotoItem {
   src: string;
   alt: string;
   projectSlug: string;
-  aspect: "portrait" | "tall";
+  aspect: "portrait" | "tall" | "landscape";
 }
 
-/**
- * Optional external media base URL (e.g. Cloudinary / CDN) for future scaling.
- * When NEXT_PUBLIC_MEDIA_BASE_URL is unset, local self-hosted assets in /public are used.
- */
-const MEDIA_BASE_URL = process.env.NEXT_PUBLIC_MEDIA_BASE_URL?.replace(/\/$/, "") ?? "";
+const MEDIA_BASE_URL =
+  process.env.NEXT_PUBLIC_MEDIA_BASE_URL?.replace(/\/$/, "") ?? "";
 
 export function resolveMediaUrl(relativePath: string): string {
   if (!relativePath.startsWith("/")) return relativePath;
@@ -109,21 +107,207 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     durationSeconds: 15,
     aspectRatio: "9/16",
     highlights: [
-      "Handleless matte taupe cabinetry",
+      "Handleless matte cabinetry",
       "Integrated tall pantry & oven tower",
       "Illuminated glass display showcase",
       "Warm under-cabinet & cove lighting",
+    ],
+  },
+  {
+    id: "upholstered-bedroom-suite",
+    slug: "upholstered-bedroom-and-mirror-suite",
+    title: "Upholstered Bedroom & Mirror Suite",
+    category: "Bedrooms",
+    thumbnail: "/images/posters/project-walkthrough-1.webp",
+    videoSource: "/videos/project-walkthrough-1.mp4",
+    projectImages: ["/images/posters/project-walkthrough-1.webp"],
+    description:
+      "Tailored bedroom suite with upholstered headboard wall panelling, organic wave dressing mirror, custom Roman blinds, and recessed perimeter ceiling lighting.",
+    durationSeconds: 18,
+    aspectRatio: "9/16",
+    highlights: [
+      "Upholstered headboard & framed wall panel",
+      "Organic wave dressing mirror & bedside unit",
+      "Custom fabric Roman blinds",
+      "Recessed cove & spotlighting",
+    ],
+  },
+  {
+    id: "kitchen-breakfast-counter",
+    slug: "contemporary-kitchen-and-breakfast-counter",
+    title: "Kitchen & Waterfall Breakfast Counter",
+    category: "Modular Kitchens",
+    thumbnail: "/images/posters/project-walkthrough-2.webp",
+    videoSource: "/videos/project-walkthrough-2.mp4",
+    projectImages: ["/images/posters/project-walkthrough-2.webp"],
+    description:
+      "Contemporary modular kitchen featuring a curved waterfall breakfast counter, sculptural pendant lighting on a timber ceiling drop, and handleless matte storage.",
+    durationSeconds: 18,
+    aspectRatio: "9/16",
+    highlights: [
+      "Curved waterfall breakfast counter",
+      "Timber ceiling drop with twin pendants",
+      "Illuminated glass upper cabinet",
+      "Full-height handleless storage",
+    ],
+  },
+  {
+    id: "floating-timber-staircase",
+    slug: "floating-timber-staircase-and-handrail",
+    title: "Floating Timber Staircase & Handrail",
+    category: "Handrails",
+    thumbnail: "/images/posters/project-walkthrough-3.webp",
+    videoSource: "/videos/project-walkthrough-3.mp4",
+    projectImages: ["/images/posters/project-walkthrough-3.webp"],
+    description:
+      "Architectural open-riser timber staircase paired with a solid wood handrail, matte-black vertical balusters, and double-height window drapery.",
+    durationSeconds: 18,
+    aspectRatio: "9/16",
+    highlights: [
+      "Solid timber open-riser treads",
+      "Precision wood & matte-black balusters",
+      "Double-height tailored curtains",
+      "Integrated step & wall accent lighting",
+    ],
+  },
+  {
+    id: "classic-dining-coffered-ceiling",
+    slug: "dining-hall-and-coffered-ceiling",
+    title: "Dining Hall & Coffered Ceiling",
+    category: "Dining & Staircases",
+    thumbnail: "/images/posters/project-walkthrough-4.webp",
+    videoSource: "/videos/project-walkthrough-4.mp4",
+    projectImages: ["/images/posters/project-walkthrough-4.webp"],
+    description:
+      "Formal dining hall anchored by a cream stone dining table, timber-framed upholstered chairs, a timber-bordered coffered ceiling, and an integrated wash counter niche.",
+    durationSeconds: 18,
+    aspectRatio: "9/16",
+    highlights: [
+      "Timber-trimmed coffered ceiling",
+      "Sculptural LED ring chandelier",
+      "Dedicated wash counter & mirror niche",
+      "Floor-to-ceiling pleated drapery",
+    ],
+  },
+  {
+    id: "modern-residence-architecture",
+    slug: "contemporary-residence-architecture-tour",
+    title: "Contemporary Residence Interior & Elevation",
+    category: "Living Spaces",
+    thumbnail: "/images/posters/project-walkthrough-5.webp",
+    videoSource: "/videos/project-walkthrough-5.mp4",
+    projectImages: ["/images/posters/project-walkthrough-5.webp"],
+    description:
+      "Complete residential exterior and interior walkthrough showcasing clean white and charcoal architectural planes, timber joinery, and balcony handrails.",
+    durationSeconds: 18,
+    aspectRatio: "9/16",
+    highlights: [
+      "Monochrome architectural facade",
+      "Custom timber windows & entrance door",
+      "Balcony metal handrail integration",
+      "Coordinated interior finishes",
+    ],
+  },
+  {
+    id: "spacious-l-modular-kitchen",
+    slug: "spacious-l-shaped-modular-kitchen",
+    title: "Spacious L-Shaped Modular Kitchen",
+    category: "Modular Kitchens",
+    thumbnail: "/images/posters/project-walkthrough-6.webp",
+    videoSource: "/videos/project-walkthrough-6.mp4",
+    projectImages: ["/images/posters/project-walkthrough-6.webp"],
+    description:
+      "Expansive L-shaped handleless modular kitchen with matte neutral cabinetry, backlit black-framed glass display cabinets, and warm under-cabinet lighting.",
+    durationSeconds: 18,
+    aspectRatio: "9/16",
+    highlights: [
+      "Full-height matte modular cabinetry",
+      "Backlit black-framed glass display",
+      "Concealed under-cabinet LED strips",
+      "Easy-clean glossy stone floor",
     ],
   },
 ];
 
 export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
   {
+    id: "sup-living-lounge",
+    title: "Arched Wall Lounge & Chandelier",
+    category: "Living Spaces",
+    src: "/images/supplied/S1ecaMLg.webp",
+    alt: "Luxury living room with recessed arched wall sconces, curved white sofas, and crystal chandelier by MAHAL INTERIOR LLP",
+    projectSlug: "contemporary-residence-architecture-tour",
+    aspect: "landscape",
+  },
+  {
+    id: "sup-tv-wall",
+    title: "Fluted Media Wall & Double Timber Doors",
+    category: "Living Spaces",
+    src: "/images/supplied/qjiQuytg.webp",
+    alt: "Living room featuring fluted architectural media wall, floating console, chandelier, and solid wood double doors",
+    projectSlug: "contemporary-residence-architecture-tour",
+    aspect: "landscape",
+  },
+  {
+    id: "sup-dining-vanity",
+    title: "Dining Room & Backlit Oval Vanity",
+    category: "Dining & Staircases",
+    src: "/images/supplied/N5D4vzvV.webp",
+    alt: "Dining area with fluted wall panelling, linear pendant, and backlit oval mirror vanity counter",
+    projectSlug: "dining-hall-and-coffered-ceiling",
+    aspect: "landscape",
+  },
+  {
+    id: "sup-master-bedroom-1",
+    title: "Symmetrical Master Suite & Drapery",
+    category: "Bedrooms",
+    src: "/images/supplied/DJs1x69X.webp",
+    alt: "Master bedroom with fluted headboard panelling, sculptural bedside pendant, and floor-to-ceiling curtains",
+    projectSlug: "contemporary-bedroom-interiors",
+    aspect: "landscape",
+  },
+  {
+    id: "sup-master-bedroom-2",
+    title: "Linear Ceiling Bedroom & Window Seat",
+    category: "Ceiling & Lighting",
+    src: "/images/supplied/HTskJact.webp",
+    alt: "Bedroom featuring linear recessed ceiling lights, full-height sheer curtains, and built-in window seat storage",
+    projectSlug: "upholstered-bedroom-and-mirror-suite",
+    aspect: "landscape",
+  },
+  {
+    id: "sup-bedroom-arches",
+    title: "Arched Moulding Bedroom & Wardrobe",
+    category: "Wardrobes",
+    src: "/images/supplied/4TfbLAzN.webp",
+    alt: "Bedroom lounge with arched wall mouldings, curved daybed, and matching arched wardrobe doors",
+    projectSlug: "contemporary-bedroom-interiors",
+    aspect: "landscape",
+  },
+  {
+    id: "sup-cove-bedroom",
+    title: "Warm Cove-Lit Bedroom & Sheer Drapery",
+    category: "Bedrooms",
+    src: "/images/supplied/aExupUBg.webp",
+    alt: "Bedroom with recessed warm perimeter cove lighting, timber headboard, and sheer curtains",
+    projectSlug: "upholstered-bedroom-and-mirror-suite",
+    aspect: "portrait",
+  },
+  {
+    id: "sup-open-kitchen-living",
+    title: "Open Living & Curved Kitchen Counter",
+    category: "Modular Kitchens",
+    src: "/images/supplied/BzU6LQLb.webp",
+    alt: "Executed open-plan living room and curved breakfast counter leading into handleless modular kitchen",
+    projectSlug: "contemporary-kitchen-and-breakfast-counter",
+    aspect: "portrait",
+  },
+  {
     id: "gal-bedroom-1",
     title: "Upholstered Suite & Fluted Headboard",
     category: "Bedrooms",
     src: "/images/posters/luxury-bedroom.webp",
-    alt: "Luxury bedroom interior with upholstered bed, fluted headboard wall panel, and warm cove lighting by MAHAL INTERIOR LLP",
+    alt: "Luxury bedroom interior with upholstered bed, fluted headboard wall panel, and warm cove lighting",
     projectSlug: "contemporary-bedroom-interiors",
     aspect: "tall",
   },
@@ -132,7 +316,7 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     title: "Mirrored Wardrobe & Full-Height Drapery",
     category: "Wardrobes",
     src: "/images/projects/luxury-bedroom-2.webp",
-    alt: "Custom mirrored wardrobe doors paired with tailored full-height curtains in a contemporary bedroom",
+    alt: "Custom mirrored wardrobe doors paired with tailored full-height curtains",
     projectSlug: "contemporary-bedroom-interiors",
     aspect: "portrait",
   },
@@ -146,20 +330,20 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     aspect: "tall",
   },
   {
-    id: "gal-dining-2",
-    title: "Marble-Finish Dining Table Detail",
-    category: "Dining & Staircases",
-    src: "/images/projects/dining-interior-2.webp",
-    alt: "Close-up of marble-finish dining table with champagne gold table settings and warm walnut door frames",
-    projectSlug: "elegant-dining-and-staircase-interiors",
-    aspect: "portrait",
+    id: "gal-handrail-2",
+    title: "Open-Riser Timber Staircase & Balusters",
+    category: "Handrails",
+    src: "/images/posters/project-walkthrough-3.webp",
+    alt: "Floating timber staircase with solid wood handrail and matte-black vertical balusters",
+    projectSlug: "floating-timber-staircase-and-handrail",
+    aspect: "tall",
   },
   {
     id: "gal-kitchen-1",
     title: "Handleless Taupe Modular Kitchen",
     category: "Modular Kitchens",
     src: "/images/posters/modular-kitchen.webp",
-    alt: "Contemporary L-shaped modular kitchen with handleless taupe cabinets and under-cabinet task lighting",
+    alt: "Contemporary L-shaped modular kitchen with handleless cabinets and under-cabinet task lighting",
     projectSlug: "premium-modular-kitchen",
     aspect: "tall",
   },
@@ -168,34 +352,7 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     title: "Walnut Pantry & Glass Crockery Display",
     category: "Ceiling & Lighting",
     src: "/images/projects/modular-kitchen-2.webp",
-    alt: "Curved false ceiling with warm cove lighting above walnut tall unit and illuminated glass crockery cabinet",
-    projectSlug: "premium-modular-kitchen",
-    aspect: "portrait",
-  },
-  {
-    id: "gal-bedroom-3",
-    title: "Bedroom Architectural Wall Panelling",
-    category: "Bedrooms",
-    src: "/images/projects/luxury-bedroom-1.webp",
-    alt: "Bedroom architectural detailing with ambient wall lighting and bespoke finishes",
-    projectSlug: "contemporary-bedroom-interiors",
-    aspect: "portrait",
-  },
-  {
-    id: "gal-handrail-1",
-    title: "Staircase Handrail & Gallery Elevation",
-    category: "Handrails",
-    src: "/images/projects/dining-interior-1.webp",
-    alt: "Walnut wood and matte-black vertical spindle staircase handrail overlooking the dining hall",
-    projectSlug: "elegant-dining-and-staircase-interiors",
-    aspect: "tall",
-  },
-  {
-    id: "gal-kitchen-3",
-    title: "Integrated Kitchen & Dining Transition",
-    category: "Modular Kitchens",
-    src: "/images/projects/modular-kitchen-1.webp",
-    alt: "Seamless transition between modular kitchen cabinetry and dining space",
+    alt: "Curved false ceiling with warm cove lighting above tall unit and illuminated glass crockery cabinet",
     projectSlug: "premium-modular-kitchen",
     aspect: "portrait",
   },
@@ -203,6 +360,7 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
 
 export const GALLERY_CATEGORIES: ("All" | ProjectCategory)[] = [
   "All",
+  "Living Spaces",
   "Bedrooms",
   "Wardrobes",
   "Modular Kitchens",

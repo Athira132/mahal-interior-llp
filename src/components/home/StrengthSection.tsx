@@ -10,14 +10,14 @@ export function StrengthSection() {
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
         <FadeIn className="mb-14 flex flex-col justify-between gap-4 border-b border-onyx/15 pb-6 sm:flex-row sm:items-end">
           <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
               02 — Our Strength
             </p>
             <h2 className="mt-2 font-serif text-3xl tracking-tight text-onyx sm:text-4xl">
               Discipline at Architectural Scale
             </h2>
           </div>
-          <p className="max-w-xs text-xs uppercase tracking-[0.18em] text-espresso/70">
+          <p className="max-w-xs text-xs font-medium uppercase tracking-[0.18em] text-espresso">
             17+ years delivering residential and commercial spaces across Kerala
           </p>
         </FadeIn>
@@ -41,7 +41,7 @@ export function StrengthSection() {
               <p className="mt-4 text-xs font-semibold uppercase tracking-[0.22em] text-onyx">
                 {stat.label}
               </p>
-              <p className="mt-1.5 text-sm text-espresso/75">{stat.sublabel}</p>
+              <p className="mt-1.5 text-sm text-espresso">{stat.sublabel}</p>
             </FadeIn>
           ))}
         </div>

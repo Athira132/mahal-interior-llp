@@ -182,7 +182,11 @@ export function ProjectsShowroomClient() {
                   >
                     <div
                       className={`relative w-full ${
-                        photo.aspect === "tall" ? "aspect-[9/16]" : "aspect-[3/4]"
+                        photo.aspect === "tall"
+                          ? "aspect-[9/16]"
+                          : photo.aspect === "landscape"
+                            ? "aspect-[4/3]"
+                            : "aspect-[3/4]"
                       }`}
                     >
                       <Image
@@ -270,7 +274,13 @@ export function ProjectsShowroomClient() {
               className="relative flex max-h-[85vh] max-w-2xl flex-col items-center"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="relative aspect-[9/16] h-[72vh] max-h-[760px] w-auto overflow-hidden border border-porcelain/15 bg-black">
+              <div
+                className={`relative overflow-hidden border border-porcelain/15 bg-black ${
+                  currentLightboxPhoto.aspect === "landscape"
+                    ? "aspect-[4/3] w-[90vw] max-w-4xl"
+                    : "aspect-[9/16] h-[72vh] max-h-[760px] w-auto"
+                }`}
+              >
                 <Image
                   src={currentLightboxPhoto.src}
                   alt={currentLightboxPhoto.alt}

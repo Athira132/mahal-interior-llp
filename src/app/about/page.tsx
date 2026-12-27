@@ -52,9 +52,8 @@ export default function AboutPage() {
         eyebrow="About MAHAL INTERIOR LLP"
         title="Seventeen Years of Architectural Craft."
         subtitle="Based in Nadapuram, Kallachi, Kozhikode, we deliver refined residential and commercial interiors across Kerala with precision and enduring care."
-        image="/images/concept/commercial.jpg"
-        imageAlt="Contemporary architectural interior gallery concept for MAHAL INTERIOR LLP"
-        isIllustrative
+        image="/images/supplied/qjiQuytg.webp"
+        imageAlt="MAHAL INTERIOR LLP living room featuring fluted media wall and solid timber double doors"
       />
 
       {/* Company Introduction & Philosophy */}
@@ -74,12 +73,12 @@ export default function AboutPage() {
             </MaskedHeading>
             <FadeIn delay={0.12}>
               <div className="my-7 h-px w-16 bg-bronze" />
-              <p className="text-base leading-relaxed text-espresso/85 sm:text-lg">
+              <p className="text-base leading-relaxed text-espresso sm:text-lg">
                 With 17 years of industry experience, MAHAL INTERIOR LLP
                 combines architectural sensibility, material knowledge, and
                 in-house execution to deliver over 200 projects annually.
               </p>
-              <p className="mt-5 text-base leading-relaxed text-espresso/75 sm:text-lg">
+              <p className="mt-5 text-base leading-relaxed text-espresso sm:text-lg">
                 Our portfolio spans private luxury homes and modern apartments
                 as well as resorts, hotels, hospitals, and shopping malls—each
                 space approached with respect for proportion, lighting, and
@@ -102,8 +101,8 @@ export default function AboutPage() {
               <CurtainReveal className="col-span-6">
                 <div className="relative aspect-[9/16] w-full overflow-hidden border border-onyx/10 bg-limestone">
                   <Image
-                    src="/images/projects/luxury-bedroom-2.webp"
-                    alt="Executed mirrored wardrobe and tailored bedroom drapery by MAHAL INTERIOR LLP"
+                    src="/images/supplied/4TfbLAzN.webp"
+                    alt="Bedroom lounge with arched wall mouldings and custom wardrobe by MAHAL INTERIOR LLP"
                     fill
                     sizes="(max-width: 1024px) 48vw, 24vw"
                     className="object-cover"

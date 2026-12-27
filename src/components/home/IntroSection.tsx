@@ -19,7 +19,7 @@ export function IntroSection() {
           {/* Left: Oversized Editorial Narrative */}
           <div className="lg:col-span-5 lg:pt-8">
             <FadeIn>
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
                 01 — The Practice
               </p>
             </FadeIn>
@@ -33,13 +33,13 @@ export function IntroSection() {
 
             <FadeIn delay={0.12}>
               <div className="my-8 h-px w-16 bg-bronze" />
-              <p className="text-base leading-relaxed text-espresso/85 sm:text-lg">
+              <p className="text-base leading-relaxed text-espresso sm:text-lg">
                 With 17 years of industry experience, MAHAL INTERIOR LLP delivers
                 premium residential and commercial interior solutions, combining
                 innovative design, quality craftsmanship and professional
                 execution.
               </p>
-              <p className="mt-5 text-base leading-relaxed text-espresso/75 sm:text-lg">
+              <p className="mt-5 text-base leading-relaxed text-espresso sm:text-lg">
                 From luxury homes and apartments to resorts, hotels, hospitals
                 and shopping malls, we transform spaces into exceptional
                 experiences.
@@ -62,8 +62,8 @@ export function IntroSection() {
             <CurtainReveal>
               <ParallaxFrame offset={24} className="relative aspect-[16/10] w-full bg-limestone">
                 <Image
-                  src="/images/concept/dining-room.jpg"
-                  alt="Architectural dining room concept with travertine marble and espresso timber"
+                  src="/images/supplied/qjiQuytg.webp"
+                  alt="MAHAL INTERIOR LLP living room with fluted wall panelling and timber double doors"
                   fill
                   sizes="(max-width: 1024px) 100vw, 58vw"
                   className="object-cover"

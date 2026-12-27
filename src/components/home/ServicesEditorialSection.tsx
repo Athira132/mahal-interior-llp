@@ -17,7 +17,7 @@ export function ServicesEditorialSection() {
         <div className="flex flex-col justify-between gap-6 border-b border-onyx/15 pb-10 md:flex-row md:items-end">
           <div>
             <FadeIn>
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
                 03 — Architectural Disciplines
               </p>
             </FadeIn>
@@ -58,8 +58,8 @@ export function ServicesEditorialSection() {
                   >
                     <div className="flex items-baseline gap-5">
                       <span
-                        className={`text-xs font-medium tracking-[0.22em] transition-colors ${
-                          isActive ? "text-bronze" : "text-onyx/40"
+                        className={`text-xs font-semibold tracking-[0.22em] transition-colors ${
+                          isActive ? "text-onyx" : "text-espresso"
                         }`}
                       >
                         {service.number}
@@ -69,12 +69,12 @@ export function ServicesEditorialSection() {
                           className={`font-serif text-2xl tracking-tight transition-colors sm:text-3xl ${
                             isActive
                               ? "text-onyx"
-                              : "text-onyx/65 group-hover:text-onyx"
+                              : "text-onyx/85 group-hover:text-onyx"
                           }`}
                         >
                           {service.title}
                         </h3>
-                        <p className="mt-1.5 max-w-md text-sm leading-relaxed text-espresso/70">
+                        <p className="mt-1.5 max-w-md text-sm leading-relaxed text-espresso">
                           {service.shortDescription}
                         </p>
                       </div>

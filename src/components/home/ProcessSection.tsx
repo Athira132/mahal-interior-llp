@@ -46,7 +46,7 @@ export function ProcessSection() {
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
         <div className="max-w-2xl">
           <FadeIn>
-            <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-bronze">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-onyx">
               06 — Methodology
             </p>
           </FadeIn>
@@ -57,7 +57,7 @@ export function ProcessSection() {
             From Vision to Reality.
           </MaskedHeading>
           <FadeIn delay={0.1}>
-            <p className="mt-4 text-sm leading-relaxed text-espresso/75 sm:text-base">
+            <p className="mt-4 text-sm leading-relaxed text-espresso sm:text-base">
               A disciplined six-stage architectural workflow guiding every
               commission from initial brief to post-handover maintenance.
             </p>
@@ -86,13 +86,13 @@ export function ProcessSection() {
                 <div className="absolute -left-[29px] top-2 h-2.5 w-2.5 border border-espresso bg-porcelain sm:hidden" />
                 <div className="mb-4 hidden h-2.5 w-2.5 border border-espresso bg-porcelain lg:absolute lg:left-0 lg:top-2.5 lg:block" />
 
-                <span className="text-xs font-medium tracking-[0.24em] text-bronze">
+                <span className="text-xs font-semibold tracking-[0.24em] text-onyx">
                   {stage.step}
                 </span>
                 <h3 className="mt-2 font-serif text-2xl text-onyx">
                   {stage.title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-espresso/75">
+                <p className="mt-2.5 text-sm leading-relaxed text-espresso">
                   {stage.description}
                 </p>
               </FadeIn>
