@@ -117,8 +117,8 @@ export function HeroSection() {
               />
             </div>
           </Link>
-          <div className="pb-1">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-porcelain/85">
+          <div className="pb-1 pr-16 sm:pr-0">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-porcelain/90">
               Executed Project
             </p>
             <p className="mt-1 font-serif text-lg leading-snug text-porcelain">
