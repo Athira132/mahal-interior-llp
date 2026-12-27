@@ -67,7 +67,7 @@ export function HeroSection() {
               initial={prefersReducedMotion ? false : { y: "100%", opacity: 0 }}
               animate={{ y: "0%", opacity: 1 }}
               transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
-              className="font-serif text-[2.65rem] leading-[0.98] tracking-[-0.02em] text-porcelain sm:text-6xl lg:text-[4.15rem] xl:text-[4.75rem]"
+              className="font-serif text-[2.65rem] leading-[0.98] tracking-[-0.02em] text-porcelain sm:text-6xl lg:font-normal lg:text-[3.35rem] lg:leading-[1.03] lg:tracking-[-0.015em] xl:text-[3.85rem]"
             >
               {SITE_CONFIG.primaryTagline}
             </motion.h1>

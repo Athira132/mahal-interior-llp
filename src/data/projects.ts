@@ -373,7 +373,6 @@ export const HOMEPAGE_FEATURED_VIDEO_IDS = [
   "modular-kitchen",
   "upholstered-bedroom-suite",
   "dining-staircase",
-  "modern-residence-architecture",
 ] as const;
 
 export const HOMEPAGE_FEATURED_VIDEOS: ProjectVideoItem[] =
@@ -413,14 +412,6 @@ export const INTERACTIVE_SHOWCASE_CATEGORIES: ShowcaseCategoryItem[] = [
     description:
       "Marble-finish dining tables, coffered ceilings, sculpted seating, and coordinated wash niches.",
     project: PROJECT_VIDEOS.find((v) => v.id === "classic-dining-coffered-ceiling")!,
-  },
-  {
-    id: "living-spaces",
-    label: "Living Spaces",
-    serviceSlug: "interior-design",
-    description:
-      "Monochrome architectural elevations, timber joinery, and cohesive residential living environments.",
-    project: PROJECT_VIDEOS.find((v) => v.id === "modern-residence-architecture")!,
   },
   {
     id: "architectural-details",

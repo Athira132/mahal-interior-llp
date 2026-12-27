@@ -38,8 +38,8 @@ export function VideoShowcaseSection() {
           </FadeIn>
         </div>
 
-        {/* Uniform Compact Grid: 2 per row on Mobile, 4 per row on Desktop */}
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4 lg:gap-6">
+        {/* Uniform Compact Grid: 3 equal columns on Desktop, stacked/3-col on Tablet/Mobile */}
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-5 lg:gap-8">
           {HOMEPAGE_FEATURED_VIDEOS.map((project) => (
             <article key={project.id} className="group flex flex-col">
               <button
