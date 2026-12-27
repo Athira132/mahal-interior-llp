@@ -108,14 +108,14 @@ export function ProjectsShowroomClient() {
         </div>
 
         {mode === "videos" && (
-          <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-8">
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3 md:gap-6">
             {PROJECT_VIDEOS.map((project) => (
               <article key={project.id} className="group flex flex-col">
                 <button
                   type="button"
                   onClick={() => setActiveVideo(project)}
                   aria-label={`Open full walkthrough for ${project.title}`}
-                  className="relative aspect-[9/16] w-full overflow-hidden border border-onyx/15 bg-onyx text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze"
+                  className="relative aspect-[4/5] w-full overflow-hidden border border-onyx/15 bg-onyx text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze"
                 >
                   <ViewportVideo
                     src={project.videoSource}
@@ -125,19 +125,19 @@ export function ProjectsShowroomClient() {
                     className="h-full w-full transition-transform duration-700 group-hover:scale-[1.03]"
                   />
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-onyx/75 via-transparent to-transparent" />
-                  <div className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center border border-porcelain/40 bg-onyx/65 text-porcelain backdrop-blur-sm transition group-hover:border-bronze group-hover:bg-bronze">
-                    <Play className="ml-0.5 h-4 w-4" />
+                  <div className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center border border-porcelain/40 bg-onyx/65 text-porcelain backdrop-blur-sm transition group-hover:border-bronze group-hover:bg-bronze sm:right-4 sm:top-4 sm:h-10 sm:w-10">
+                    <Play className="ml-0.5 h-3.5 w-3.5 sm:h-4 sm:w-4" />
                   </div>
                 </button>
 
-                <div className="mt-5 border-b border-onyx/10 pb-5">
-                  <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-bronze">
+                <div className="mt-3 border-b border-onyx/10 pb-3.5 sm:mt-4 sm:pb-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-espresso sm:text-[11px] sm:tracking-[0.24em]">
                     {project.category}
                   </p>
-                  <h2 className="mt-1.5 font-serif text-2xl text-onyx sm:text-3xl">
+                  <h2 className="mt-1 font-serif text-lg leading-snug text-onyx sm:text-2xl">
                     {project.title}
                   </h2>
-                  <p className="mt-2.5 text-sm leading-relaxed text-espresso/75">
+                  <p className="mt-1.5 hidden text-sm leading-relaxed text-espresso sm:line-clamp-2 sm:block">
                     {project.description}
                   </p>
                 </div>
