@@ -51,7 +51,8 @@ export const SERVICES: ServiceItem[] = [
       "Contemporary modular kitchens combining functionality, elegance and efficient storage solutions.",
     fullDescription:
       "Engineered for everyday ergonomics and architectural calm, our modular kitchens pair handleless matte and timber finishes, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
-    heroImage: "/images/supplied/BzU6LQLb.webp",
+    heroImage: "/images/concept/modular-kitchen.jpg",
+    heroImageIsIllustrative: true,
     secondaryImage: "/images/posters/project-walkthrough-2.webp",
     benefits: [
       "Ergonomic L-shaped, U-shaped, parallel, and island kitchen layouts",
@@ -105,7 +106,8 @@ export const SERVICES: ServiceItem[] = [
       "Visualize interior concepts, materials and layouts before project execution.",
     fullDescription:
       "Eliminate guesswork before site work begins. Our 3D visualization studio translates floor plans into photorealistic views, allowing you to review proportions, lighting moods, ceiling profiles, and material combinations with complete clarity.",
-    heroImage: "/images/supplied/qjiQuytg.webp",
+    heroImage: "/images/editorial/design-studio-materials.jpg",
+    heroImageIsIllustrative: true,
     secondaryImage: "/images/supplied/HTskJact.webp",
     benefits: [
       "True-to-scale spatial previews before fabrication starts",
@@ -185,7 +187,8 @@ export const SERVICES: ServiceItem[] = [
       "Modern ceiling solutions incorporating elegant finishes and architectural lighting.",
     fullDescription:
       "Architectural ceilings define volume, conceal services, and cast warm ambient glow across walls and cabinetry. We design and execute minimalist gypsum, coffered, and timber-accented ceilings with recessed spotlights and indirect LED strips.",
-    heroImage: "/images/supplied/aExupUBg.webp",
+    heroImage: "/images/concept/ceiling.jpg",
+    heroImageIsIllustrative: true,
     secondaryImage: "/images/projects/modular-kitchen-2.webp",
     benefits: [
       "Clean minimalist profiles with concealed LED cove illumination",

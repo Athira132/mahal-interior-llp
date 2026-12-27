@@ -96,9 +96,11 @@ export function ServiceSecondaryImage({
         sizes="(max-width: 1024px) 100vw, 420px"
         className="object-cover"
       />
-      <span className="absolute bottom-3 left-3 bg-onyx/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-porcelain">
-        {isIllustrative ? "Illustrative Architectural Concept" : "Executed Project"}
-      </span>
+      {isIllustrative && (
+        <span className="absolute bottom-3 left-3 bg-onyx/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-porcelain">
+          Illustrative Architectural Concept
+        </span>
+      )}
     </div>
   );
 }

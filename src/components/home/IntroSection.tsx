@@ -71,30 +71,19 @@ export function IntroSection() {
               </ParallaxFrame>
             </CurtainReveal>
 
-            {/* Inset Real Executed Frame */}
+            {/* Inset Executed Frame (Desktop Only) */}
             <FadeIn
               delay={0.2}
-              className="mt-6 flex items-end justify-between gap-6 border-t border-onyx/10 pt-6 sm:mt-0 sm:border-t-0 sm:pt-0 lg:absolute lg:-bottom-12 lg:-left-10 lg:w-64 lg:border lg:border-onyx/10 lg:bg-porcelain lg:p-3 lg:shadow-xl"
+              className="hidden lg:absolute lg:-bottom-12 lg:-left-10 lg:block lg:w-64 lg:border lg:border-onyx/10 lg:bg-porcelain lg:p-3 lg:shadow-xl"
             >
-              <div className="relative aspect-[9/16] w-28 shrink-0 overflow-hidden bg-limestone sm:w-36 lg:w-full">
+              <div className="relative aspect-[9/16] w-full overflow-hidden bg-limestone">
                 <Image
                   src="/images/posters/project-walkthrough-1.webp"
-                  alt="Executed upholstered bedroom suite by MAHAL INTERIOR LLP"
+                  alt="Upholstered bedroom suite by MAHAL INTERIOR LLP"
                   fill
-                  sizes="(max-width: 1024px) 144px, 240px"
+                  sizes="240px"
                   className="object-cover"
                 />
-                <span className="absolute bottom-2 left-2 bg-onyx/85 px-2 py-0.5 text-[9px] uppercase tracking-[0.2em] text-porcelain">
-                  Executed Work
-                </span>
-              </div>
-              <div className="lg:hidden">
-                <p className="text-[10px] uppercase tracking-[0.24em] text-bronze">
-                  Real Portfolio
-                </p>
-                <p className="mt-1 font-serif text-xl text-onyx">
-                  Crafted in Nadapuram & Kozhikode
-                </p>
               </div>
             </FadeIn>
           </div>

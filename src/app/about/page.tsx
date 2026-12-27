@@ -107,23 +107,17 @@ export default function AboutPage() {
                     sizes="(max-width: 1024px) 48vw, 24vw"
                     className="object-cover"
                   />
-                  <span className="absolute bottom-2.5 left-2.5 bg-onyx/85 px-2.5 py-1 text-[9px] uppercase tracking-[0.2em] text-porcelain">
-                    Executed Work
-                  </span>
                 </div>
               </CurtainReveal>
               <CurtainReveal delay={0.12} className="col-span-6 mt-8 sm:mt-12">
                 <div className="relative aspect-[9/16] w-full overflow-hidden border border-onyx/10 bg-limestone">
                   <Image
                     src="/images/posters/modular-kitchen.webp"
-                    alt="Executed contemporary handleless modular kitchen by MAHAL INTERIOR LLP"
+                    alt="Contemporary handleless modular kitchen by MAHAL INTERIOR LLP"
                     fill
                     sizes="(max-width: 1024px) 48vw, 24vw"
                     className="object-cover"
                   />
-                  <span className="absolute bottom-2.5 left-2.5 bg-onyx/85 px-2.5 py-1 text-[9px] uppercase tracking-[0.2em] text-porcelain">
-                    Executed Work
-                  </span>
                 </div>
               </CurtainReveal>
             </div>
