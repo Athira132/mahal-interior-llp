@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MAHAL INTERIOR LLP
 
-## Getting Started
+Official digital showroom and architectural portfolio website for **MAHAL INTERIOR LLP**, a residential and commercial interior solutions company based in Nadapuram, Kallachi, Kozhikode, Kerala.
 
-First, run the development server:
+## Tech Stack
+
+- **Framework:** Next.js (App Router, TypeScript)
+- **Styling:** Tailwind CSS v4
+- **Typography:** Cormorant Garamond & Manrope (`next/font/google`)
+- **Motion:** Framer Motion & GSAP ScrollTrigger
+- **Icons:** Lucide React
+- **Hosting:** Vercel (connected via GitHub)
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Verification Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+```
 
-## Learn More
+## Media Management & Adding New Projects
 
-To learn more about Next.js, take a look at the following resources:
+All project videos, WebP posters, and gallery frames are managed centrally in `src/data/projects.ts`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 1. Video Optimization Guidelines
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Before adding new videos to `public/videos/`, optimize them for web delivery (H.264, `yuv420p`, `+faststart`, muted for ambient previews):
 
-## Deploy on Vercel
+```bash
+ffmpeg -i input.mp4 -c:v libx264 -pix_fmt yuv420p -profile:v high -level 4.0 -crf 24 -movflags +faststart -an public/videos/project-name.mp4
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Generate a WebP poster frame:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+ffmpeg -ss 00:00:01 -i public/videos/project-name.mp4 -vframes 1 -c:v libwebp -quality 82 public/images/posters/project-name.webp
+```
+
+### 2. Adding Entries
+
+Append a new entry to `PROJECT_VIDEOS` and/or `GALLERY_PHOTOS` in `src/data/projects.ts` with title, category, thumbnail, video source, and description.
+
+### 3. Migrating to Cloudinary or an External CDN
+
+All media URLs pass through `resolveMediaUrl()` in `src/data/projects.ts`. To offload large media collections to Cloudinary or another CDN without redesigning the gallery, set:
+
+```env
+NEXT_PUBLIC_MEDIA_BASE_URL=https://res.cloudinary.com/<your-cloud-name>/...
+```

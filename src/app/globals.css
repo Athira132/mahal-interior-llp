@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ivory: #f8f5ef;
+  --soft-white: #faf8f5;
+  --taupe: #b5a393;
+  --walnut: #624839;
+  --champagne: #bba477;
+  --charcoal: #252321;
+  --background: #f8f5ef;
+  --foreground: #252321;
 }
 
 @theme inline {
+  --color-ivory: #f8f5ef;
+  --color-soft-white: #faf8f5;
+  --color-taupe: #b5a393;
+  --color-walnut: #624839;
+  --color-champagne: #bba477;
+  --color-charcoal: #252321;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #f8f5ef;
+  color: #252321;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f5ef;
+  color: #252321;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #bba477;
+  color: #252321;
+}
+
+/* Thin architectural scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f5ef;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b5a393;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #624839;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
