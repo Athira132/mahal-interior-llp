@@ -8,6 +8,7 @@ import {
   RelatedProjectWalkthrough,
   ServiceSecondaryImage,
 } from "@/components/services/ServiceDetailClient";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { getServiceBySlug, SERVICES } from "@/data/services";
 import { PROJECT_VIDEOS } from "@/data/projects";
 import { SITE_CONFIG } from "@/data/site";
@@ -71,6 +72,13 @@ export default async function ServiceDetailPage({
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+          { name: service.title, path: `/services/${service.slug}` },
+        ]}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}

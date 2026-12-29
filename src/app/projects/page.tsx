@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/PageHero";
 import { ProjectsShowroomClient } from "@/components/projects/ProjectsShowroomClient";
 import { ContactBannerSection } from "@/components/home/ContactBannerSection";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { PROJECT_VIDEOS } from "@/data/projects";
 import { SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Projects — Digital Showroom | Real Interior Walkthroughs",
+  title: "Interior Design Projects & Portfolio | MAHAL",
   description:
-    "Explore MAHAL INTERIOR LLP's digital showroom featuring real executed interior video walkthroughs and architectural photography of luxury bedrooms, modular kitchens, dining areas, and staircase handrails.",
+    "Explore completed interior design projects and video walkthroughs by MAHAL INTERIOR LLP across Nadapuram, Kallachi and Kozhikode, Kerala.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/projects`,
   },
@@ -23,15 +24,25 @@ export default function ProjectsPage() {
     thumbnailUrl: `${SITE_CONFIG.domain}${video.thumbnail}`,
     contentUrl: `${SITE_CONFIG.domain}${video.videoSource}`,
     duration: `PT${video.durationSeconds}S`,
-    uploadDate: "2026-12-24",
+    uploadDate: video.uploadDate,
     publisher: {
       "@type": "Organization",
       name: SITE_CONFIG.name,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.logo}`,
+      },
     },
   }));
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Projects", path: "/projects" },
+        ]}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -24,22 +24,23 @@ const instrumentSans = Instrument_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default: `${SITE_CONFIG.name} | Luxury Interior Architecture in Kozhikode, Kerala`,
-    template: `%s | ${SITE_CONFIG.name}`,
+    default: "Interior Designers in Nadapuram, Kozhikode | MAHAL",
+    template: "%s",
   },
-  description: SITE_CONFIG.description,
+  description:
+    "MAHAL INTERIOR LLP offers premium home and commercial interiors, modular kitchens and customized interior solutions in Kozhikode with 17+ years of experience.",
   keywords: [
-    "Interior designers in Kozhikode",
     "Interior designers in Nadapuram",
     "Interior designers in Kallachi",
-    "Interior design company in Calicut",
-    "Luxury interior designers in Kerala",
-    "Modular kitchen in Kozhikode",
+    "Interior designers in Kozhikode",
+    "Interior designers in Calicut",
+    "Best interior designers in Nadapuram",
+    "Interior design company in Kozhikode",
     "Modular kitchen in Nadapuram",
     "Home interior designers in Kozhikode",
-    "Commercial interior designers in Kerala",
-    "Bedroom interior design in Kozhikode",
-    "Ceiling design in Nadapuram",
+    "Luxury interior designers in Kerala",
+    "Commercial interior designers in Kozhikode",
+    "Premium interior design company in Kerala",
     "MAHAL INTERIOR LLP",
   ],
   openGraph: {
@@ -47,22 +48,24 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_CONFIG.domain,
     siteName: SITE_CONFIG.name,
-    title: `${SITE_CONFIG.name} — ${SITE_CONFIG.primaryTagline}`,
-    description: SITE_CONFIG.description,
+    title: "Interior Designers in Nadapuram, Kozhikode | MAHAL",
+    description:
+      "MAHAL INTERIOR LLP offers premium home and commercial interiors, modular kitchens and customized interior solutions in Kozhikode with 17+ years of experience.",
     images: [
       {
-        url: "/images/posters/dining-interior.webp",
-        width: 576,
-        height: 1024,
-        alt: "MAHAL INTERIOR LLP Luxury Dining and Staircase Interior",
+        url: "/images/supplied/S1ecaMLg.webp",
+        width: 1200,
+        height: 900,
+        alt: "Luxury interior design lounge by MAHAL INTERIOR LLP in Kozhikode",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.name} — ${SITE_CONFIG.primaryTagline}`,
-    description: SITE_CONFIG.description,
-    images: ["/images/posters/dining-interior.webp"],
+    title: "Interior Designers in Nadapuram, Kozhikode | MAHAL",
+    description:
+      "MAHAL INTERIOR LLP offers premium home and commercial interiors, modular kitchens and customized interior solutions in Kozhikode with 17+ years of experience.",
+    images: ["/images/supplied/S1ecaMLg.webp"],
   },
   alternates: {
     canonical: SITE_CONFIG.domain,
@@ -71,6 +74,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export default function RootLayout({
@@ -78,37 +84,78 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const localBusinessJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "InteriorDesigner",
-    name: SITE_CONFIG.name,
-    url: SITE_CONFIG.domain,
-    logo: `${SITE_CONFIG.domain}${SITE_CONFIG.logo}`,
-    image: `${SITE_CONFIG.domain}/images/posters/dining-interior.webp`,
-    description: SITE_CONFIG.description,
-    telephone: ["+919048310317", "+918891376317"],
-    email: SITE_CONFIG.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Nadapuram, Kallachi",
-      addressLocality: "Kozhikode",
-      addressRegion: "Kerala",
-      postalCode: "673506",
-      addressCountry: "IN",
+  const sameAs = [
+    SITE_CONFIG.social.instagram,
+    SITE_CONFIG.social.facebook,
+    SITE_CONFIG.social.youtube,
+    SITE_CONFIG.social.googleBusiness,
+  ];
+
+  const structuredData = [
+    {
+      "@context": "https://schema.org",
+      "@type": "InteriorDesigner",
+      "@id": `${SITE_CONFIG.domain}/#localbusiness`,
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.domain,
+      logo: `${SITE_CONFIG.domain}${SITE_CONFIG.logo}`,
+      image: `${SITE_CONFIG.domain}/images/supplied/S1ecaMLg.webp`,
+      description: SITE_CONFIG.description,
+      telephone: ["+919048310317", "+918891376317"],
+      email: SITE_CONFIG.email,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Nadapuram, Kallachi",
+        addressLocality: "Kozhikode",
+        addressRegion: "Kerala",
+        postalCode: "673506",
+        addressCountry: "IN",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 11.6877345,
+        longitude: 75.6725224,
+      },
+      areaServed: ["Nadapuram", "Kallachi", "Kozhikode", "Calicut", "Kerala"],
+      sameAs,
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 11.6877345,
-      longitude: 75.6725224,
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": `${SITE_CONFIG.domain}/#organization`,
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.domain,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.logo}`,
+      },
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: "+919048310317",
+          contactType: "customer service",
+          areaServed: "IN",
+        },
+        {
+          "@type": "ContactPoint",
+          telephone: "+918891376317",
+          contactType: "customer service",
+          areaServed: "IN",
+        },
+      ],
+      sameAs,
     },
-    areaServed: ["Nadapuram", "Kallachi", "Kozhikode", "Calicut", "Kerala"],
-    sameAs: [
-      SITE_CONFIG.social.instagram,
-      SITE_CONFIG.social.facebook,
-      SITE_CONFIG.social.youtube,
-      SITE_CONFIG.social.googleBusiness,
-    ],
-  };
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${SITE_CONFIG.domain}/#website`,
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.domain,
+      publisher: {
+        "@id": `${SITE_CONFIG.domain}/#organization`,
+      },
+    },
+  ];
 
   return (
     <html
@@ -119,7 +166,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessJsonLd),
+            __html: JSON.stringify(structuredData),
           }}
         />
         <Navbar />

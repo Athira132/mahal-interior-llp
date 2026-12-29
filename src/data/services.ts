@@ -39,9 +39,9 @@ export const SERVICES: ServiceItem[] = [
       "Turnkey site execution",
     ],
     relatedProjectId: "modern-residence-architecture",
-    seoTitle: "Interior Design in Kozhikode & Nadapuram | MAHAL INTERIOR LLP",
+    seoTitle: "Home & Commercial Interior Designers in Kozhikode | MAHAL",
     seoDescription:
-      "Bespoke residential and commercial interior design solutions in Nadapuram, Kallachi, and Kozhikode, Kerala by MAHAL INTERIOR LLP.",
+      "Trusted home and commercial interior designers in Nadapuram, Kallachi, Kozhikode and Calicut delivering luxury residential and commercial interiors across Kerala.",
   },
   {
     slug: "modular-kitchen",
@@ -50,7 +50,7 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Contemporary modular kitchens combining functionality, elegance and efficient storage solutions.",
     fullDescription:
-      "Engineered for everyday ergonomics and architectural calm, our modular kitchens pair handleless matte and timber finishes, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
+      "Engineered for everyday ergonomics and architectural calm, our modular kitchens in Nadapuram, Kallachi, and Kozhikode pair handleless matte and timber finishes, soft-close hardware, tall appliance towers, and under-cabinet task lighting tailored to Kerala homes.",
     heroImage: "/images/concept/modular-kitchen.jpg",
     heroImageIsIllustrative: true,
     secondaryImage: "/images/posters/project-walkthrough-2.webp",
@@ -67,9 +67,9 @@ export const SERVICES: ServiceItem[] = [
       "Precision installation & alignment",
     ],
     relatedProjectId: "modular-kitchen",
-    seoTitle: "Modular Kitchen in Kozhikode & Nadapuram | MAHAL INTERIOR LLP",
+    seoTitle: "Modular Kitchen in Nadapuram | MAHAL",
     seoDescription:
-      "Contemporary handleless modular kitchens with smart storage and premium finishes in Nadapuram, Kallachi, Kozhikode.",
+      "Custom modular kitchens in Nadapuram, Kallachi and Kozhikode by MAHAL INTERIOR LLP featuring handleless cabinets, smart storage and precision execution.",
   },
   {
     slug: "bedroom-interiors",
@@ -78,7 +78,7 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Customized bedroom furniture, wardrobes and sophisticated interior finishes.",
     fullDescription:
-      "Designed as tranquil private sanctuaries, our bedroom interiors integrate custom upholstered beds, fluted headboard wall panelling, mirrored or matte full-height wardrobes, bedside joinery, and layered ambient lighting.",
+      "Designed as tranquil private sanctuaries, our bedroom interiors in Kozhikode and Nadapuram integrate customized bedroom sets, fluted headboard wall panelling, mirrored or matte full-height wardrobes, bedside joinery, and layered ambient lighting.",
     heroImage: "/images/supplied/DJs1x69X.webp",
     secondaryImage: "/images/supplied/4TfbLAzN.webp",
     benefits: [
@@ -94,9 +94,9 @@ export const SERVICES: ServiceItem[] = [
       "Coordinated soft furnishings & lighting",
     ],
     relatedProjectId: "contemporary-bedroom",
-    seoTitle: "Bedroom Interior Design in Kozhikode | MAHAL INTERIOR LLP",
+    seoTitle: "Bedroom Interior Designers in Kozhikode | MAHAL",
     seoDescription:
-      "Luxury bedroom interiors, custom wardrobes, and wall panelling in Kozhikode and Nadapuram by MAHAL INTERIOR LLP.",
+      "Bespoke bedroom interior design in Kozhikode and Nadapuram with customized bedroom sets, wardrobes, wall panelling and warm ambient lighting by MAHAL.",
   },
   {
     slug: "3d-design",
@@ -121,9 +121,9 @@ export const SERVICES: ServiceItem[] = [
       "Material & lighting mood boards",
       "Revision rounds prior to execution",
     ],
-    seoTitle: "3D Interior Design & Visualization in Kozhikode | MAHAL INTERIOR LLP",
+    seoTitle: "3D Interior Design in Kozhikode | MAHAL",
     seoDescription:
-      "Photorealistic 3D interior design visualization and material planning in Kozhikode, Kerala by MAHAL INTERIOR LLP.",
+      "Photorealistic 3D interior design and visualization in Kozhikode and Nadapuram by MAHAL INTERIOR LLP so you can preview materials and layouts before execution.",
   },
   {
     slug: "curtains",
@@ -132,7 +132,7 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Elegant curtains and window treatments that enhance the character of interior spaces.",
     fullDescription:
-      "Window treatments soften architectural lines and shape natural daylight. We tailor full-height sheer and blackout drapery, concealed ceiling tracks, and motorized or manual blinds that harmonize with your room palette.",
+      "Window treatments soften architectural lines and shape natural daylight. We tailor customized curtains in Nadapuram, Kallachi, and Kozhikode—including full-height sheer and blackout drapery, concealed ceiling tracks, and blinds that harmonize with your room palette.",
     heroImage: "/images/supplied/HTskJact.webp",
     secondaryImage: "/images/supplied/aExupUBg.webp",
     benefits: [
@@ -148,9 +148,9 @@ export const SERVICES: ServiceItem[] = [
       "Steaming & final drape dressing",
     ],
     relatedProjectId: "upholstered-bedroom-suite",
-    seoTitle: "Luxury Curtains & Window Treatments in Kozhikode | MAHAL INTERIOR LLP",
+    seoTitle: "Customized Curtains in Nadapuram | MAHAL",
     seoDescription:
-      "Custom full-height curtains, sheer drapery, and architectural window treatments in Nadapuram and Kozhikode.",
+      "Customized curtains and window treatments in Nadapuram, Kallachi and Kozhikode by MAHAL INTERIOR LLP featuring full-height sheer and blackout drapery.",
   },
   {
     slug: "handrails",
@@ -175,9 +175,9 @@ export const SERVICES: ServiceItem[] = [
       "Final polish & safety inspection",
     ],
     relatedProjectId: "floating-timber-staircase",
-    seoTitle: "Staircase Handrails & Balustrades in Kozhikode | MAHAL INTERIOR LLP",
+    seoTitle: "Staircase Handrail Designs in Kozhikode | MAHAL",
     seoDescription:
-      "Custom architectural staircase handrails in wood and metal for homes and commercial spaces in Kozhikode, Kerala.",
+      "Modern staircase handrails in Kozhikode and Nadapuram by MAHAL INTERIOR LLP crafted in seasoned timber and matte metal to complement your interiors.",
   },
   {
     slug: "ceiling-design",
@@ -186,7 +186,7 @@ export const SERVICES: ServiceItem[] = [
     shortDescription:
       "Modern ceiling solutions incorporating elegant finishes and architectural lighting.",
     fullDescription:
-      "Architectural ceilings define volume, conceal services, and cast warm ambient glow across walls and cabinetry. We design and execute minimalist gypsum, coffered, and timber-accented ceilings with recessed spotlights and indirect LED strips.",
+      "Architectural ceilings define volume, conceal services, and cast warm ambient glow across walls and cabinetry. We design and execute false ceiling and gypsum ceiling designs in Nadapuram, Kozhikode, and Calicut with recessed spotlights and indirect LED strips.",
     heroImage: "/images/concept/ceiling.jpg",
     heroImageIsIllustrative: true,
     secondaryImage: "/images/projects/modular-kitchen-2.webp",
@@ -203,9 +203,9 @@ export const SERVICES: ServiceItem[] = [
       "Seamless putty & matte finish painting",
     ],
     relatedProjectId: "classic-dining-coffered-ceiling",
-    seoTitle: "Ceiling Design in Nadapuram & Kozhikode | MAHAL INTERIOR LLP",
+    seoTitle: "False Ceiling Design in Kozhikode | MAHAL",
     seoDescription:
-      "Modern false ceiling design with architectural cove lighting in Nadapuram, Kallachi, and Kozhikode by MAHAL INTERIOR LLP.",
+      "Modern false ceiling and gypsum ceiling design in Nadapuram, Kozhikode and Calicut with recessed spotlights and warm cove lighting by MAHAL INTERIOR LLP.",
   },
 ];
 

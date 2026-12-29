@@ -7,12 +7,13 @@ import { StrengthSection } from "@/components/home/StrengthSection";
 import { Glory2027Section } from "@/components/home/Glory2027Section";
 import { ContactBannerSection } from "@/components/home/ContactBannerSection";
 import { CurtainReveal, FadeIn, MaskedHeading } from "@/components/motion/ArchitecturalReveal";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "About Us | 17+ Years of Interior Excellence in Kozhikode",
+  title: "About MAHAL INTERIOR LLP | 17+ Years of Expertise",
   description:
-    "Discover MAHAL INTERIOR LLP — 17+ years of residential and commercial interior design, 200+ annual projects, 100+ skilled professionals, and dedicated maintenance support in Nadapuram, Kozhikode.",
+    "Discover MAHAL INTERIOR LLP in Nadapuram, Kallachi, Kozhikode—17+ years of residential and commercial interior design, 200+ annual projects and 100+ professionals.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/about`,
   },
@@ -48,6 +49,12 @@ const PILLARS = [
 export default function AboutPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "About Us", path: "/about" },
+        ]}
+      />
       <PageHero
         eyebrow="About MAHAL INTERIOR LLP"
         title="Seventeen Years of Architectural Craft."
@@ -85,13 +92,19 @@ export default function AboutPage() {
                 long-term durability.
               </p>
             </FadeIn>
-            <FadeIn delay={0.2} className="mt-8">
+            <FadeIn delay={0.2} className="mt-8 flex flex-wrap gap-4">
               <Link
                 href="/projects"
                 className="group inline-flex items-center gap-3 border border-onyx bg-onyx px-7 py-3.5 text-xs font-medium uppercase tracking-[0.22em] text-porcelain transition hover:bg-espresso"
               >
                 Explore Completed Projects
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </Link>
+              <Link
+                href="/services"
+                className="inline-flex items-center border border-onyx/30 px-6 py-3.5 text-xs font-medium uppercase tracking-[0.22em] text-onyx transition hover:border-onyx hover:bg-limestone"
+              >
+                Our Services
               </Link>
             </FadeIn>
           </div>

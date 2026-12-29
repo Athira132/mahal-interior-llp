@@ -9,20 +9,21 @@ import { ProcessSection } from "@/components/home/ProcessSection";
 import { Glory2027Section } from "@/components/home/Glory2027Section";
 import { VisionSection } from "@/components/home/VisionSection";
 import { ContactBannerSection } from "@/components/home/ContactBannerSection";
-import { PROJECT_VIDEOS } from "@/data/projects";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
+import { HOMEPAGE_FEATURED_VIDEOS } from "@/data/projects";
 import { SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.name} | Luxury Interior Designers in Nadapuram, Kozhikode`,
+  title: "Interior Designers in Nadapuram, Kozhikode | MAHAL",
   description:
-    "EXPERIENCE THE ART OF LUXURY. MAHAL INTERIOR LLP delivers bespoke residential and commercial interior solutions, modular kitchens, bedroom interiors, and architectural finishes in Nadapuram, Kallachi, Kozhikode, Kerala.",
+    "MAHAL INTERIOR LLP offers premium home and commercial interiors, modular kitchens and customized interior solutions in Kozhikode with 17+ years of experience.",
   alternates: {
     canonical: SITE_CONFIG.domain,
   },
 };
 
 export default function HomePage() {
-  const videoObjectsJsonLd = PROJECT_VIDEOS.map((video) => ({
+  const videoObjectsJsonLd = HOMEPAGE_FEATURED_VIDEOS.map((video) => ({
     "@context": "https://schema.org",
     "@type": "VideoObject",
     name: video.title,
@@ -30,7 +31,7 @@ export default function HomePage() {
     thumbnailUrl: `${SITE_CONFIG.domain}${video.thumbnail}`,
     contentUrl: `${SITE_CONFIG.domain}${video.videoSource}`,
     duration: `PT${video.durationSeconds}S`,
-    uploadDate: "2026-12-24",
+    uploadDate: video.uploadDate,
     publisher: {
       "@type": "Organization",
       name: SITE_CONFIG.name,
@@ -43,6 +44,7 @@ export default function HomePage() {
 
   return (
     <>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

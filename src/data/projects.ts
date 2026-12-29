@@ -18,6 +18,7 @@ export interface ProjectVideoItem {
   description: string;
   location?: string;
   durationSeconds: number;
+  uploadDate: string;
   aspectRatio: "9/16";
   highlights: string[];
 }
@@ -57,6 +58,7 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     description:
       "Serene luxury bedroom featuring floor-to-ceiling mirrored wardrobes, tailored full-height drapery, architectural wall panelling, and warm ambient cove lighting.",
     durationSeconds: 19,
+    uploadDate: "2026-12-24",
     aspectRatio: "9/16",
     highlights: [
       "Mirrored full-height wardrobes",
@@ -81,6 +83,7 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     description:
       "Double-height dining and circulation space anchored by a marble-finish dining table, walnut and matte-black staircase handrails, and custom under-stair storage cabinetry.",
     durationSeconds: 20,
+    uploadDate: "2026-12-24",
     aspectRatio: "9/16",
     highlights: [
       "Marble-finish dining centerpiece",
@@ -105,6 +108,7 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     description:
       "Contemporary handleless modular kitchen finished in warm taupe and walnut tones with integrated tall appliance units, illuminated glass crockery display, and task lighting.",
     durationSeconds: 15,
+    uploadDate: "2026-12-24",
     aspectRatio: "9/16",
     highlights: [
       "Handleless matte cabinetry",
@@ -123,7 +127,8 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     projectImages: ["/images/posters/project-walkthrough-1.webp"],
     description:
       "Tailored bedroom suite with upholstered headboard wall panelling, organic wave dressing mirror, custom Roman blinds, and recessed perimeter ceiling lighting.",
-    durationSeconds: 18,
+    durationSeconds: 14,
+    uploadDate: "2026-12-27",
     aspectRatio: "9/16",
     highlights: [
       "Upholstered headboard & framed wall panel",
@@ -142,7 +147,8 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     projectImages: ["/images/posters/project-walkthrough-2.webp"],
     description:
       "Contemporary modular kitchen featuring a curved waterfall breakfast counter, sculptural pendant lighting on a timber ceiling drop, and handleless matte storage.",
-    durationSeconds: 18,
+    durationSeconds: 17,
+    uploadDate: "2026-12-27",
     aspectRatio: "9/16",
     highlights: [
       "Curved waterfall breakfast counter",
@@ -161,7 +167,8 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     projectImages: ["/images/posters/project-walkthrough-3.webp"],
     description:
       "Architectural open-riser timber staircase paired with a solid wood handrail, matte-black vertical balusters, and double-height window drapery.",
-    durationSeconds: 18,
+    durationSeconds: 14,
+    uploadDate: "2026-12-27",
     aspectRatio: "9/16",
     highlights: [
       "Solid timber open-riser treads",
@@ -180,7 +187,8 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     projectImages: ["/images/posters/project-walkthrough-4.webp"],
     description:
       "Formal dining hall anchored by a cream stone dining table, timber-framed upholstered chairs, a timber-bordered coffered ceiling, and an integrated wash counter niche.",
-    durationSeconds: 18,
+    durationSeconds: 15,
+    uploadDate: "2026-12-27",
     aspectRatio: "9/16",
     highlights: [
       "Timber-trimmed coffered ceiling",
@@ -199,7 +207,8 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     projectImages: ["/images/posters/project-walkthrough-5.webp"],
     description:
       "Complete residential exterior and interior walkthrough showcasing clean white and charcoal architectural planes, timber joinery, and balcony handrails.",
-    durationSeconds: 18,
+    durationSeconds: 16,
+    uploadDate: "2026-12-27",
     aspectRatio: "9/16",
     highlights: [
       "Monochrome architectural facade",
@@ -218,7 +227,8 @@ export const PROJECT_VIDEOS: ProjectVideoItem[] = [
     projectImages: ["/images/posters/project-walkthrough-6.webp"],
     description:
       "Expansive L-shaped handleless modular kitchen with matte neutral cabinetry, backlit black-framed glass display cabinets, and warm under-cabinet lighting.",
-    durationSeconds: 18,
+    durationSeconds: 16,
+    uploadDate: "2026-12-27",
     aspectRatio: "9/16",
     highlights: [
       "Full-height matte modular cabinetry",

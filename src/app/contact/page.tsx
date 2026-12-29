@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { ConsultationForm } from "@/components/contact/ConsultationForm";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { getWhatsAppUrl, SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Book an Interior Consultation in Kozhikode",
+  title: "Contact MAHAL INTERIOR LLP | Kallachi, Nadapuram",
   description:
-    "Contact MAHAL INTERIOR LLP in Nadapuram, Kallachi, Kozhikode, Kerala. Call +91 90483 10317 or +91 88913 76317, email mahalgalery@gmail.com, or book a WhatsApp consultation.",
+    "Contact MAHAL INTERIOR LLP in Nadapuram, Kallachi, Kozhikode. Call +91 90483 10317 or +91 88913 76317, email mahalgalery@gmail.com or book via WhatsApp.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/contact`,
   },
@@ -16,6 +17,12 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Contact Us", path: "/contact" },
+        ]}
+      />
       <PageHero
         eyebrow="Contact Us"
         title="Let's Create Something Extraordinary."

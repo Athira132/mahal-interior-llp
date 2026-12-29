@@ -34,15 +34,15 @@ export function IntroSection() {
             <FadeIn delay={0.12}>
               <div className="my-8 h-px w-16 bg-bronze" />
               <p className="text-base leading-relaxed text-espresso sm:text-lg">
-                With 17 years of industry experience, MAHAL INTERIOR LLP delivers
-                premium residential and commercial interior solutions, combining
-                innovative design, quality craftsmanship and professional
-                execution.
+                With 17+ years of industry experience, MAHAL INTERIOR LLP is a
+                trusted interior design company in Nadapuram, Kallachi,
+                Kozhikode and Calicut, delivering bespoke residential and
+                commercial interiors across Kerala.
               </p>
               <p className="mt-5 text-base leading-relaxed text-espresso sm:text-lg">
-                From luxury homes and apartments to resorts, hotels, hospitals
-                and shopping malls, we transform spaces into exceptional
-                experiences.
+                From luxury homes, modular kitchens and apartments to resorts,
+                hotels, hospitals and shopping malls, we transform spaces into
+                enduring architectural experiences.
               </p>
             </FadeIn>
 

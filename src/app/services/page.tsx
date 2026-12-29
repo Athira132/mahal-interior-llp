@@ -4,14 +4,15 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { ContactBannerSection } from "@/components/home/ContactBannerSection";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { SERVICES } from "@/data/services";
 import { SITE_CONFIG } from "@/data/site";
 import { CurtainReveal, FadeIn } from "@/components/motion/ArchitecturalReveal";
 
 export const metadata: Metadata = {
-  title: "Interior Design Services | Modular Kitchens, Bedrooms & Ceilings",
+  title: "Interior Design Services in Kozhikode | MAHAL",
   description:
-    "Explore MAHAL INTERIOR LLP services in Nadapuram & Kozhikode: Interior Design, Modular Kitchen, Bedroom Interiors, 3D Interior Design, Curtains, Handrails, and Ceiling Design.",
+    "Explore MAHAL INTERIOR LLP services in Nadapuram & Kozhikode: modular kitchens, bedroom interiors, 3D design, curtains, handrails and false ceilings.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/services`,
   },
@@ -20,6 +21,12 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+        ]}
+      />
       <PageHero
         eyebrow="Our Services"
         title="Crafted for Every Space."
