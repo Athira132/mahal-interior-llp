@@ -128,6 +128,49 @@ export default function ContactPage() {
                 </svg>
                 Instagram
               </a>
+
+              <a
+                href={SITE_CONFIG.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 border border-onyx/30 px-5 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-onyx transition hover:border-onyx hover:bg-limestone"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                Facebook
+              </a>
+
+              <a
+                href={SITE_CONFIG.social.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 border border-onyx/30 px-5 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-onyx transition hover:border-onyx hover:bg-limestone"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                  <path d="m10 15 5-3-5-3v6Z" />
+                </svg>
+                YouTube
+              </a>
             </div>
           </div>
 
@@ -175,7 +218,7 @@ export default function ContactPage() {
           <div className="relative aspect-[16/9] max-h-[460px] w-full overflow-hidden border border-onyx/15 bg-porcelain">
             <iframe
               title="MAHAL INTERIOR LLP — Nadapuram, Kallachi, Kozhikode Location Map"
-              src="https://maps.google.com/maps?q=Nadapuram,+Kallachi,+Kozhikode,+Kerala,+India&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=11.6877345,75.6725224+(Mahal+interior+solutions,+Nadapuram,+Kallachi,+Keralam+673506)&t=&z=16&ie=UTF8&iwloc=&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className="h-full w-full border-0"

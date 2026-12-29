@@ -93,10 +93,21 @@ export default function RootLayout({
       streetAddress: "Nadapuram, Kallachi",
       addressLocality: "Kozhikode",
       addressRegion: "Kerala",
+      postalCode: "673506",
       addressCountry: "IN",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 11.6877345,
+      longitude: 75.6725224,
+    },
     areaServed: ["Nadapuram", "Kallachi", "Kozhikode", "Calicut", "Kerala"],
-    sameAs: [SITE_CONFIG.social.instagram, SITE_CONFIG.social.googleBusiness],
+    sameAs: [
+      SITE_CONFIG.social.instagram,
+      SITE_CONFIG.social.facebook,
+      SITE_CONFIG.social.youtube,
+      SITE_CONFIG.social.googleBusiness,
+    ],
   };
 
   return (

@@ -37,7 +37,10 @@ export const SITE_CONFIG = {
   social: {
     instagram:
       "https://www.instagram.com/mahalinteriors_?utm_source=qr&jplx=dWI2M2t2bnF1YW0w",
-    googleBusiness: "https://share.google/HjCJjthpZxAjwFr5F",
+    facebook: "https://www.facebook.com/share/1BX2xWCMyT/",
+    youtube: "https://youtube.com/@mahalinterior?si=eYFI5T3pJPoyFiwE",
+    googleBusiness:
+      "https://www.google.com/maps/place/Mahal+interior+solutions,+Nadapuram,+Kallachi,+Keralam+673506/@11.6877345,75.6725224,15z/data=!4m6!3m5!1s0x3ba681df50f63c11:0x9d0ab7b0b52d44e3!8m2!3d11.6877345!4d75.6725224!16s%2Fg%2F11wmsbwgq8?g_ep=Eg1tbF8yMDI2MTIxNV8wIOC7DCoASAJQAQ%3D%3D",
   },
   stats: [
     {
