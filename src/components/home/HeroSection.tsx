@@ -25,7 +25,7 @@ export function HeroSection() {
           ariaLabel="MAHAL INTERIOR LLP luxury dining and staircase walkthrough"
           className="h-full w-full"
         />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-onyx/90 via-onyx/45 to-onyx/45" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(10,10,10,0.86)_0%,rgba(10,10,10,0.58)_36%,rgba(10,10,10,0.18)_56%,rgba(10,10,10,0)_70%)]" />
       </div>
 
       {/* Desktop Background: Full-Width Architectural Photography */}
@@ -43,8 +43,8 @@ export function HeroSection() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-onyx/85 via-onyx/45 to-onyx/40" />
-        <div className="absolute inset-0 bg-gradient-to-r from-onyx/85 via-onyx/45 to-onyx/20" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,rgba(10,10,10,0.82)_0%,rgba(10,10,10,0.52)_34%,rgba(10,10,10,0.15)_55%,rgba(10,10,10,0)_68%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-onyx/70 via-onyx/25 to-transparent" />
       </motion.div>
 
       {/* Architectural Content Grid */}
